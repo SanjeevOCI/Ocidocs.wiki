@@ -4,4 +4,9 @@
 
 ## Steps in OCI
 
+### Compartments - Parent and child
+
 ![image](https://github.com/user-attachments/assets/f3375176-37f6-4edc-b39d-4f33f52d20f5)
+
+![image](https://github.com/user-attachments/assets/f6ed819a-bd44-4081-bb54-d54b7c953af1)
+
