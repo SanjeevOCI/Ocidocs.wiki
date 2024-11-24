@@ -27,9 +27,10 @@ Provide a VCN name (Example - _testvcn2_) and put the VCN IPv4 CIDR block in Con
 
 
 
-## Step 4 :- The new VCN has been created
+## Step 4 :- The new VCN has been created. Click on "_View VCN_" to see the VCN details.
 
-![image](https://github.com/user-attachments/assets/599753c5-f0cd-4618-b716-482d09ce6b6d)
+![image](https://github.com/user-attachments/assets/909b2bf0-ec67-445d-a1c9-1900c9c5b928)
+
+![image](https://github.com/user-attachments/assets/64d18b32-b53a-43b4-85b2-11b80f95ea56)
 
 
-![image](https://github.com/user-attachments/assets/24af791d-ac82-4355-8714-1f5ebd7b9a82)
