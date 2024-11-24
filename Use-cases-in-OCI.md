@@ -4,7 +4,7 @@
 
 ## Root Cause :- VCN was created in the incorrect compartment
 
-## Solution :- Old VCN deleted. Created New VCN in NetworkCompartment. Both Subnets(Public and Private) are visible after VNC creation
+## Solution :- Old VCN deleted. Created New VCN in the correct compartment - NetworkCompartment. Both Subnets(Public and Private) are now visible after VNC creation
 
 ![image](https://github.com/user-attachments/assets/6529d070-6d37-4859-8a30-f3700b0dd55e)
 
