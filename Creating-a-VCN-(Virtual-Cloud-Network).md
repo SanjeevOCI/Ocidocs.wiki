@@ -4,8 +4,6 @@
 
 ![image](https://github.com/user-attachments/assets/b133bcd9-5c89-4539-8c5d-e605dd5ad9ed)
 
-![image](https://github.com/user-attachments/assets/17749df4-066c-463a-8865-27f371b848c8)
-
 
 
 ## Step 2 :- Click on "_Start VCN Wizard_", and select the "_Create VCN with Internet Connectivity_" page. Please ensure that "_networkcompartment_" is selected in the Compartment section.
@@ -14,6 +12,8 @@
 ### Put the VCN IPv4 CIDR block in Configure VCN. 
 ### Populate IPv4 CIDR block in the sections - "Configure public subnet" and "Configure private subnet". 
 #### After that Click on "Next"
+
+![image](https://github.com/user-attachments/assets/17749df4-066c-463a-8865-27f371b848c8)
 
 ![image](https://github.com/user-attachments/assets/14b9ab5c-7fcc-48f2-86eb-a4f3f3efcc12)
 
