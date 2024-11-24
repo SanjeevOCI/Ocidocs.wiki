@@ -13,7 +13,7 @@
 
 
 
-## Step 3 :- Provide an instance name (Example - testcomputeinstance1) and make the appropriate selections for mentioned sections - Placement, Security, Image and shape, Primary VNIC information, Add SSH keys(Download both Public and Private keys), Boot volume & Block volumes. Once done, Click on "Create"
+## Step 3 :- Provide an instance name (Example - testcomputeinstance1) and make the appropriate selections for mentioned sections - Placement, Security, Image and shape, Primary VNIC information, Add SSH keys(Download both Public and Private keys), Boot volume & Block volumes. Once done, Click on "_Create_"
 
 ![image](https://github.com/user-attachments/assets/0af115ca-2ebd-4446-93c3-3102b5fe99a6)
 
