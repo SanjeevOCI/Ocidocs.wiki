@@ -1,19 +1,19 @@
 # Steps to create a Compute Instance
 
-## Step 1 :- Go to Oracle Cloud --> Burger Menu --> Compute --> Instances --> Select "computecompartment" in Compartment section
+## Step 1 :- Go to Oracle Cloud --> Burger Menu --> Compute --> Instances --> Select "_computecompartment_" in Compartment section
 
 ![image](https://github.com/user-attachments/assets/b763e0fa-404b-4282-b0d0-ba4670a81d59)
 
 
 
-## Step 2 :- Click on "Create Instance", which will open the Create compute instance page with default settings. Please ensure that "computecompartment" is selected when choosing the compartment where the instance needs to be created
+## Step 2 :- Click on "Create Instance", which will open the Create compute instance page with default settings. Please ensure that "_computecompartment_" is selected when choosing the compartment where the instance needs to be created
 
 ![image](https://github.com/user-attachments/assets/45c28e1d-563b-4ba1-9a7e-c61b64fad19e)
 
 
 
 
-## Step 3 :- Provide an instance name (Example - testcomputeinstance1) and make the appropriate selections for mentioned sections - Placement, Security, Image and shape, Primary VNIC information, Add SSH keys(Download both Public and Private keys), Boot volume & Block volumes. Once done, Click on "_Create_"
+## Step 3 :- Provide an instance name (Example - _testcomputeinstance1_) and make the appropriate selections for mentioned sections - Placement, Security, Image and shape, Primary VNIC information, Add SSH keys(_Download both Public and Private keys_), Boot volume & Block volumes. Once done, Click on "_Create_"
 
 ![image](https://github.com/user-attachments/assets/0af115ca-2ebd-4446-93c3-3102b5fe99a6)
 
