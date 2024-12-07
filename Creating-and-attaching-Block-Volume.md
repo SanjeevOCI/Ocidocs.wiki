@@ -97,12 +97,13 @@ Run “fdisk /dev/sdb” command , and type m for help
 
 ## 4. Create a Physical Volume
 
-pvcreate /dev/sdb1
-
+`pvcreate /dev/sdb1`
 
 To display the physical volume created,
 
-pvdisplay /dev/sdb1
+`pvdisplay /dev/sdb1`
+
+![Create and Dispaly Physical Volume](https://github.com/user-attachments/assets/5f7af12c-5b05-498b-8af4-5991b4bd3581)
 
 
 -----------------------------------------------------------------------------------------------------------------
@@ -110,9 +111,13 @@ pvdisplay /dev/sdb1
 
 ## 5. Create a Volume Group
 
-vgcreate vg_u01 /dev/sdb1
+`vgcreate vg_u01 /dev/sdb1`
 
 Run “vgdisplay vg_u01” to display the volume group created and to see the Number of Physical Extent.
+
+`vgdisplay vg_u01`
+
+![Create and Display Volume Group](https://github.com/user-attachments/assets/53247d26-c47e-417e-b73d-3149b65697a5)
 
 
 -----------------------------------------------------------------------------------------------------------------
@@ -120,12 +125,14 @@ Run “vgdisplay vg_u01” to display the volume group created and to see the Nu
 
 ## 6. Create a logical volume and map it to our volume group
 
+`lvcreate -l 12799 -n lv_u01 vg_u01`
 
-lvcreate -l 12799 -n lv_u01 vg_u01
-
-ls -l /dev/mapper/vg_u01-lv_u01
+`ls -l /dev/mapper/vg_u01-lv_u01`
 
 Logical volume is created inside our volume group
+
+
+![Create a logical volume and map it to our volume group](https://github.com/user-attachments/assets/20ea35b9-b1b8-4e3a-b73c-bc411c336325)
 
 
 -----------------------------------------------------------------------------------------------------------------
@@ -133,18 +140,23 @@ Logical volume is created inside our volume group
 
 ## 7. Format this logical volume using a file system
 
-mkfs.ext4 /dev/mapper/vg_u01-lv_u01
+`mkfs.ext4 /dev/mapper/vg_u01-lv_u01`
+
+![Format Logical Volume](https://github.com/user-attachments/assets/23ae9f7d-ad46-4d62-a185-ace89f0ab059)
+
 
 -----------------------------------------------------------------------------------------------------------------
 
 
 ## 8. Create a Directory and mount the logical volume
 
-mkdir /u01
+`mkdir /u01`
 
-mount -t ext4  /dev/mapper/vg_u01-lv_u01  /u01
+`mount -t ext4  /dev/mapper/vg_u01-lv_u01  /u01`
 
 Now we can see the logical volume is mounted.
+
+![Create directory and mount the logical volume](https://github.com/user-attachments/assets/4a906080-f309-465f-ab78-a65a32ccc24a)
 
 
 -----------------------------------------------------------------------------------------------------------------
@@ -152,9 +164,17 @@ Now we can see the logical volume is mounted.
 
 ## 9. Mount this volume permanently in /etc/fstab or else after server reboot this volume will be removed.
 
-/dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2
+`/dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2`
 
-We have to add this line in /etc/fstab and run mount –a command.
+We have to add this line in /etc/fstab
+
+![mount volume permanently in etc fstab](https://github.com/user-attachments/assets/20c18262-02c6-4f09-8610-e9d967fdf03c)
+
+
+Run the command "systemctl daemon-reload" to mount this volume premanently
+
+`systemctl daemon-reload`
+
 
 
 
