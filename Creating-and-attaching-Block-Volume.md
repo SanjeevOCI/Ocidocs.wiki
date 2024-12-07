@@ -40,6 +40,125 @@
 
 ![Block volume creation successful_4](https://github.com/user-attachments/assets/91bf2c19-a491-4628-b808-b2df4ea910c2)
 
+-----------------------------------------------------------------------------------------------------------------
+
+## 3. Reflecting the Block Volume in the server
+
+
+1. After the Block Volume had been attached, Login to the server through Putty, in order to update the new volume in the server.
+
+
+2. Run lsblk command to check the existing volumes in the server.
+
+![Exsiting volumes in the Server](https://github.com/user-attachments/assets/8d74e190-ae2c-4c54-8bb3-485f3e1305a3)
+
+
+3. Go to three dots --> iSCSI commands & information and Copy the connect command.
+
+![Attach Block Volume to Instance_5](https://github.com/user-attachments/assets/17de6573-ce4f-4f15-a95e-42fb9925bb73)
+
+![Attach Block Volume to Instance_6](https://github.com/user-attachments/assets/85bd776d-af92-43d5-b708-97f3d3b36d6d)
+
+
+4. Execute the copied commands in the server
+
+![Attach Block Volume to Instance_7](https://github.com/user-attachments/assets/df82e4b2-d2a6-40e2-9b49-026afd94bff2)
+
+ After this we can check, one new volume will be created
+
+![Attach Block Volume to Instance_8](https://github.com/user-attachments/assets/6231b243-eb56-4ac7-8449-27e18285be3a)
+
+ We can run “df –h” command to check if this volume is showing or not.
+
+![Attach Block Volume to Instance_9](https://github.com/user-attachments/assets/fbfc6076-6812-4c90-9c23-b7be517195c1)
+
+ It is still not showing so now we have to mount this volume to be ready to be used.
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+
+## 4. Create a new partition
+
+1. Formatting the Disk
+
+Run “fdisk /dev/sdb” command , and type m for help
+
+`fdisk /dev/sdb`
+
+2. Type “n” to create a new partition. 
+
+
+![Attach Block Volume to Instance_New Partition](https://github.com/user-attachments/assets/bc908a30-314d-4380-971e-3096b635db91)
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+
+## 4. Create a Physical Volume
+
+pvcreate /dev/sdb1
+
+
+To display the physical volume created,
+
+pvdisplay /dev/sdb1
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+
+## 5. Create a Volume Group
+
+vgcreate vg_u01 /dev/sdb1
+
+Run “vgdisplay vg_u01” to display the volume group created and to see the Number of Physical Extent.
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+
+## 6. Create a logical volume and map it to our volume group
+
+
+lvcreate -l 12799 -n lv_u01 vg_u01
+
+ls -l /dev/mapper/vg_u01-lv_u01
+
+Logical volume is created inside our volume group
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+
+## 7. Format this logical volume using a file system
+
+mkfs.ext4 /dev/mapper/vg_u01-lv_u01
+
+-----------------------------------------------------------------------------------------------------------------
+
+
+## 8. Create a Directory and mount the logical volume
+
+mkdir /u01
+
+mount -t ext4  /dev/mapper/vg_u01-lv_u01  /u01
+
+Now we can see the logical volume is mounted.
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+
+## 9. Mount this volume permanently in /etc/fstab or else after server reboot this volume will be removed.
+
+/dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2
+
+We have to add this line in /etc/fstab and run mount –a command.
+
+
+
+
 
 
 
