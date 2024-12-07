@@ -115,7 +115,9 @@ Run “fdisk /dev/sdb” command , and type m for help
 
 1. Run "vgcreate vg_u01 /dev/sdb1" to create the volume group
 
-`vgcreate vg_u01 /dev/sdb1`
+```
+vgcreate vg_u01 /dev/sdb1
+```
 
 2. Run “vgdisplay vg_u01” to display the volume group created and to see the Number of Physical Extent.
 
