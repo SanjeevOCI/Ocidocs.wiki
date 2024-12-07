@@ -18,6 +18,7 @@
 
 
 3. New Block Volume has been created
+
 ![Block_Volume_Creation_7](https://github.com/user-attachments/assets/7e168cff-95ed-4728-9014-cc0bc8cbca1e)
 
 -----------------------------------------------------------------------------------------------------------------
