@@ -64,15 +64,15 @@
 
 ![Attach Block Volume to Instance_7](https://github.com/user-attachments/assets/df82e4b2-d2a6-40e2-9b49-026afd94bff2)
 
- After this we can check, one new volume will be created
+ After this when we check, we see one new volume is created
 
 ![Attach Block Volume to Instance_8](https://github.com/user-attachments/assets/6231b243-eb56-4ac7-8449-27e18285be3a)
 
- We can run “df –h” command to check if this volume is showing or not.
+ Run “df –h” command to check if this volume is showing or not.
 
 ![Attach Block Volume to Instance_9](https://github.com/user-attachments/assets/fbfc6076-6812-4c90-9c23-b7be517195c1)
 
- It is still not showing so now we have to mount this volume to be ready to be used.
+ As the volume is still not showing, we need to mount this volume to be ready to be used.
 
 
 -----------------------------------------------------------------------------------------------------------------
@@ -97,9 +97,11 @@ Run “fdisk /dev/sdb” command , and type m for help
 
 ## 4. Create a Physical Volume
 
+1. Run "pvcreate /dev/sdb1" to create the physical volume
+
 `pvcreate /dev/sdb1`
 
-To display the physical volume created,
+2. Run "pvdisplay /dev/sdb1" to display the physical volume created
 
 `pvdisplay /dev/sdb1`
 
@@ -111,9 +113,11 @@ To display the physical volume created,
 
 ## 5. Create a Volume Group
 
+1. Run "vgcreate vg_u01 /dev/sdb1" to create the volume group
+
 `vgcreate vg_u01 /dev/sdb1`
 
-Run “vgdisplay vg_u01” to display the volume group created and to see the Number of Physical Extent.
+2. Run “vgdisplay vg_u01” to display the volume group created and to see the Number of Physical Extent.
 
 `vgdisplay vg_u01`
 
@@ -125,12 +129,14 @@ Run “vgdisplay vg_u01” to display the volume group created and to see the Nu
 
 ## 6. Create a logical volume and map it to our volume group
 
+1. Run the below commands to create the logical volume
+
 `lvcreate -l 12799 -n lv_u01 vg_u01`
 
 `ls -l /dev/mapper/vg_u01-lv_u01`
 
-Logical volume is created inside our volume group
 
+2. Logical volume is now created inside our volume group
 
 ![Create a logical volume and map it to our volume group](https://github.com/user-attachments/assets/20ea35b9-b1b8-4e3a-b73c-bc411c336325)
 
@@ -148,32 +154,41 @@ Logical volume is created inside our volume group
 -----------------------------------------------------------------------------------------------------------------
 
 
-## 8. Create a Directory and mount the logical volume
+## 8. Create a Directory to mount the logical volume
+
+1. Run the below commands to mount the logical volume
 
 `mkdir /u01`
 
 `mount -t ext4  /dev/mapper/vg_u01-lv_u01  /u01`
 
-Now we can see the logical volume is mounted.
+
+2. Now we are able to see that the logical volume is mounted.
 
 ![Create directory and mount the logical volume](https://github.com/user-attachments/assets/4a906080-f309-465f-ab78-a65a32ccc24a)
+
+
+
 
 
 -----------------------------------------------------------------------------------------------------------------
 
 
-## 9. Mount this volume permanently in /etc/fstab or else after server reboot this volume will be removed.
+## 9. Mount the volume permanently in /etc/fstab or else it will get removed after the server reboots.
+
+1. Add the line below in /etc/fstab
 
 `/dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2`
-
-We have to add this line in /etc/fstab
 
 ![mount volume permanently in etc fstab](https://github.com/user-attachments/assets/20c18262-02c6-4f09-8610-e9d967fdf03c)
 
 
-Run the command "systemctl daemon-reload" to mount this volume premanently
+2. Run the command "systemctl daemon-reload" to mount this volume premanently
 
 `systemctl daemon-reload`
+
+![Run mount command](https://github.com/user-attachments/assets/deb6e64b-8f57-4f1a-9923-aa10b2e0f8e9)
+
 
 
 
