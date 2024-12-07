@@ -1,6 +1,6 @@
 # Steps to create a Block Volume & attach to a Compute Instance
 
-## Creating a Block Volume
+## 1. Creating a Block Volume
 
 1. Navigate to Burger Menu --> Storage --> Block Volumes --> Create Block Volume
 
@@ -22,7 +22,7 @@ Note :- Please ensure to create the Block volume in the same Compartment and Ava
 
 -----------------------------------------------------------------------------------------------------------------
 
-## Attaching a Block Volume to a Compute Instance
+## 2. Attaching a Block Volume to a Compute Instance
 
 1. Click on the newly created Block Volume --> Select "Attached Instance" option On the left side  --> Click on "Attach to Instance" --> Select Instance Name and click "Attach" --> Block volume is now attached to the Instance
  
