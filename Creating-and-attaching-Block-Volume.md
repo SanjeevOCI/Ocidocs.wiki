@@ -8,8 +8,8 @@
 ![Block_Volume_Creation_2](https://github.com/user-attachments/assets/fb658ca1-189a-4df4-8586-ff8a9172f6d0)
 
 
-2. Enter the details - Block Volume Name, Compartment Name, Availability zone etc and click on "Create Block Volume"
-Note :- Please ensure to create the Block volume in the same Compartment and Availability zone as the compute instance, so that it can be added to it.
+2. Enter the details - Block Volume Name, Compartment Name, Availability zone etc and click on "Create Block Volume".
+   Note :- Please ensure to create the Block volume in the same Compartment and Availability zone as the compute instance, so that it can be added to it.
 
 ![Block_Volume_Creation_3](https://github.com/user-attachments/assets/5a060da8-10f4-4a28-a9e8-44a6b19f3eca)
 ![Block_Volume_Creation_4](https://github.com/user-attachments/assets/576738de-2e58-4e0e-aca3-dd7b5faac062)
