@@ -2,11 +2,11 @@
 
 ## 1. Detach the Block Volume from the exiting Instance
 
-**Note**:- _Before detaching the Block volume, Please follow the below steps to ensure that the block volume data can be validated in the new instance_
+**Note**:- _Before detaching the Block volume, Please follow the below steps to ensure that the block volume data can be validated in the new instance
 
-            _1) Add a test file in the mounted folder /u01_
+            1) Add a test file in the mounted folder /u01
 
-            _2) Take a count of the files in /u01 folder --> du -sh /u01_
+            2) Take a count of the files in /u01 folder --> du -sh /u01_
 
 1. Navigate to Burger Menu --> Compute --> Instances --> Select "computecompartment" in Compartment section --> Select the Instance --> Click on "Attached Block Volumes" to see the Block Volume attached to the existing Instance
 
