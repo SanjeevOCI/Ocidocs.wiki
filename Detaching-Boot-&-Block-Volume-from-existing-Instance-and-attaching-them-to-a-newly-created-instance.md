@@ -36,12 +36,14 @@
 
 
 
-6. Navigate to the three dots in "Attached Block Volumes" --> Detach the Block Volume
+6. Navigate to the three dots in "Attached Block Volumes" --> Detach the Block Volume 
  
 ![Detach_Volume_1](https://github.com/user-attachments/assets/83fe37fd-fa7f-417f-87ab-85cee3949dcc)
 
-
 ![Detach_Volume_2](https://github.com/user-attachments/assets/c4c3af08-9d94-493a-a566-a75828e8bdf0)
+
+
+7. Block Volume is now removed
 
 
 ![Detach_Volume_6](https://github.com/user-attachments/assets/306961df-0887-40c3-9b12-1f108b9a2503)
@@ -136,7 +138,7 @@
 
 -----------------------------------------------------------------------------------------------------------------
 
-Login to the New Instance and sudo to Root
+## 8. Login to the New Instance and sudo to Root
 
 
 
