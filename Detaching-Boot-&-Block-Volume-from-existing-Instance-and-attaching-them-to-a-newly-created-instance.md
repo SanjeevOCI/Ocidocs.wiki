@@ -2,6 +2,10 @@
 
 ## 1. Detach the Block Volume from the exiting Instance
 
+**Note **:- Before detaching the Block volume, Please follow the below steps to ensure that the block volume data can be validated in the new instance
+            1) Add a test file in the mounted folder /u01
+            2) Take a count of the files in /u01 folder --> du -sh /u01
+
 1. Navigate to Burger Menu --> Compute --> Instances --> Select "computecompartment" in Compartment section --> Select the Instance --> Click on "Attached Block Volumes" to see the Block Volume attached to the existing Instance
 
 ![Block_Volume_2](https://github.com/user-attachments/assets/3182e14c-e8ab-4aee-83fc-6a5e73a2f9f3)
@@ -136,7 +140,7 @@ As per "lsblk" command, the Logical Volume is there, but it is not pointing to a
 
 -----------------------------------------------------------------------------------------------------------------
 
-## 8. Reflecting the Block Volume in the New Instance
+## 8. Login to the New Instance through Putty
 
      
    1. Login to the server through putty using opc and make appropriate changes for root login
