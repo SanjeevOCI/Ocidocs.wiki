@@ -6,7 +6,7 @@
 
             1) Add a test file in the mounted folder /u01
 
-            2) Take a count of the files in /u01 folder --> du -sh /u01_
+            2) Take a count of the files in /u01 folder --> du -sh /u01
 
 1. Navigate to Burger Menu --> Compute --> Instances --> Select "computecompartment" in Compartment section --> Select the Instance --> Click on "Attached Block Volumes" to see the Block Volume attached to the existing Instance
 
