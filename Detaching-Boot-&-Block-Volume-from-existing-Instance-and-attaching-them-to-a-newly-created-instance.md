@@ -79,6 +79,8 @@ Attach the snapshot
 ![Boot Volume of New Instance](https://github.com/user-attachments/assets/1a9a57aa-f1b9-4705-bc88-d7b79ae93000)
 
 
+
+
 2. Select the Boot Volume of the deleted instance --> Click on "Save"
 
 
