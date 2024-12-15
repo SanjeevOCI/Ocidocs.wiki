@@ -20,6 +20,9 @@
 
 ![Block volume drive after unmounting](https://github.com/user-attachments/assets/1db94204-7a07-4720-98c1-45b24493eaef)
 
+As per "df -h command", /u01 folder is no longer available. 
+As per "lsblk" command, the Logical Volume is there, but it is not pointing to any folder. It has been unmounted. 
+
 
 4. Execute the copied iSCSI DISCONNECT commands in the server
 
