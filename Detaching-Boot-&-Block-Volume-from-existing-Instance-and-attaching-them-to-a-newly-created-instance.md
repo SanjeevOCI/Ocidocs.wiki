@@ -2,7 +2,7 @@
 
 ## 1. Detach the Block Volume from the exiting Instance
 
-**Note**:- _Before detaching the Block volume, Please follow the below steps to ensure that the block volume data can be validated in the new instance
+**Note**:- Before detaching the Block volume, Please follow the below steps to ensure that the block volume data can be validated in the new instance
 
             1) Add a test file in the mounted folder /u01
 
