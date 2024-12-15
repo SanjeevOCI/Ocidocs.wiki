@@ -136,23 +136,72 @@ As per "lsblk" command, the Logical Volume is there, but it is not pointing to a
 
 -----------------------------------------------------------------------------------------------------------------
 
-## 8. Login to the New Instance and check for root login
+## 8. Reflecting the Block Volume in the New Instance
 
      
+   1. Login to the server through putty using opc and make appropriate changes for root login
+
    ![Post_Attachment_Server_Login_1](https://github.com/user-attachments/assets/979c74fa-8850-4bff-8363-e361ccc59bc4)
  
    ![Post_Attachment_Server_Login_2](https://github.com/user-attachments/assets/c169c04f-e136-4b66-bdb1-b72ca2d53713)
 
-   ![Post_Attachment_Server_Login_3](https://github.com/user-attachments/assets/87ebcaa6-af05-4ec6-8ce8-22461c0566fd)
+   
+   2. Run lsblk command to check the existing volumes in the server.   
+
+   ![Post_Attachment_Server_Login_3](https://github.com/user-attachments/assets/92c3cbea-0fe9-40ae-b241-2fdcac61a89c)
 
 
 -----------------------------------------------------------------------------------------------------------------
 
-## 9. Login to the New Instance and check for the attached volume
+## 9. Reflecting the Block Volume in the server
 
-     
-   ![Post_Attachment_Server_Login_1](https://github.com/user-attachments/assets/979c74fa-8850-4bff-8363-e361ccc59bc4)
- 
-   ![Post_Attachment_Server_Login_2](https://github.com/user-attachments/assets/c169c04f-e136-4b66-bdb1-b72ca2d53713)
+   1. Navigate to the three dots in "Attached Block Volumes" --> iSCSI commands & information and Copy the connect command.
+  
+   ![Post_Attachment_Server_Login_5](https://github.com/user-attachments/assets/f849c9a5-c2bd-4ea0-bce2-0341ec9c6804)
 
-   ![Post_Attachment_Server_Login_3](https://github.com/user-attachments/assets/92c3cbea-0fe9-40ae-b241-2fdcac61a89c)
+   ![Post_Attachment_Server_Login_6](https://github.com/user-attachments/assets/44fabba9-c673-4611-8204-4ca23708e3b2)
+
+
+   
+   2. Execute the copied commands in the server.
+  
+   ![Post_Attachment_Block_Volume_1](https://github.com/user-attachments/assets/f9bc33f1-a26c-4766-87b0-17695dc4de06)
+
+
+   Running the "lsblk" command shows that the Block volume is now preserved.
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+## 10. Mount the logical volume on the directory /u01
+
+   1. Run the below command to mount the logical volume
+
+   `mount -t ext4  /dev/mapper/vg_u01-lv_u01  /u01`
+
+
+   2. Run "df -h" command to confirm that the logical volume is mounted.
+
+   ![Post_Attachment_Block_Volume_4](https://github.com/user-attachments/assets/79d498de-0abf-493e-8869-765bbb7851db)
+
+-----------------------------------------------------------------------------------------------------------------
+
+
+## 11. Mount the volume permanently in /etc/fstab
+
+   1. Add the line below in /etc/fstab
+
+   `/dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2`
+
+   ![mount volume permanently in etc fstab](https://github.com/user-attachments/assets/20c18262-02c6-4f09-8610-e9d967fdf03c)
+
+
+   2. Run the command "mount -a" to mount this volume premanently
+
+      `mount -a`
+
+     ![Post_Attachment_Block_Volume_5](https://github.com/user-attachments/assets/dba48597-698b-42d5-8d4c-d901751d68d5)
+
+     Check for the files created in previous instance to confirm all files in block volume have been copied to the new instance.
+
+   
