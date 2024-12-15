@@ -208,6 +208,6 @@ As per "lsblk" command, the Logical Volume is there, but it is not pointing to a
 
    Check for the files created in previous instance to confirm all files in block volume have been copied to the new instance.
 
- #  This completes the steps to Detach and Reattach Boot & Block Volumes to Another Instance
+ ### #  This completes the steps to Detach and Reattach Boot & Block Volumes to Another Instance
 
    
