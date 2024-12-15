@@ -203,7 +203,9 @@ As per "lsblk" command, the Logical Volume is there, but it is not pointing to a
 
    ![mount volume permanently in etc fstab](https://github.com/user-attachments/assets/20c18262-02c6-4f09-8610-e9d967fdf03c)
    
-   
+   ![Post_Attachment_Block_Volume_5](https://github.com/user-attachments/assets/05806a0f-27f8-4834-8824-5ce00a8b3825)
+
+
    Check for the files created in previous instance to confirm all files in block volume have been copied to the new instance.
 
    
