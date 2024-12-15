@@ -118,12 +118,7 @@ As per "lsblk" command, the Logical Volume is there, but it is not pointing to a
 
 ## 7. Attach the Block Volume
 
-1. Login to the New Instance and sudo to Root
-
-![Detach_Volume_21](https://github.com/user-attachments/assets/5c21dc80-233e-49e5-ae02-5aa4b42f9ee0)
-
-
-2. Navigate to Burger Menu --> Storage --> Block Volumes --> Select the Block Volume to be attached --> Select "Attached Instance" option On the left side  --> Click on "Attach to Instance" --> Select New Instance Name and click "Attach" --> Block volume is now attached to the Instance
+   1. Navigate to Burger Menu --> Storage --> Block Volumes --> Select the Block Volume to be attached --> Select "Attached Instance" option On the left side  --> Click on "Attach to Instance" --> Select New Instance Name and click "Attach" --> Block volume is now attached to the Instance
  
 
 ![Attach Block Volume to Instance_1](https://github.com/user-attachments/assets/52253e20-4504-45b0-a04b-21a11f11f6c3)
@@ -135,13 +130,29 @@ As per "lsblk" command, the Logical Volume is there, but it is not pointing to a
 ![Detach_Volume_23](https://github.com/user-attachments/assets/7de0ef56-714d-4152-a7af-28065d84a14b)
 
 
-3. Click on the newly created Block Volume --> Select "Attached Instance" option On the left side  --> Click on "Attach to Instance" --> Select Instance Name and click "Attach" --> Block volume is now attached to the Instance
+   2. Click on the newly created Block Volume --> Select "Attached Instance" option On the left side  --> Click on "Attach to Instance" --> Select Instance Name and click "Attach" --> Block volume is now attached to the Instance
 
 
 
 -----------------------------------------------------------------------------------------------------------------
 
-## 8. Login to the New Instance and sudo to Root
+## 8. Login to the New Instance and check for root login
+
+     
+   ![Post_Attachment_Server_Login_1](https://github.com/user-attachments/assets/979c74fa-8850-4bff-8363-e361ccc59bc4)
+ 
+   ![Post_Attachment_Server_Login_2](https://github.com/user-attachments/assets/c169c04f-e136-4b66-bdb1-b72ca2d53713)
+
+   ![Post_Attachment_Server_Login_3](https://github.com/user-attachments/assets/87ebcaa6-af05-4ec6-8ce8-22461c0566fd)
 
 
+-----------------------------------------------------------------------------------------------------------------
 
+## 9. Login to the New Instance and check for the attached volume
+
+     
+   ![Post_Attachment_Server_Login_1](https://github.com/user-attachments/assets/979c74fa-8850-4bff-8363-e361ccc59bc4)
+ 
+   ![Post_Attachment_Server_Login_2](https://github.com/user-attachments/assets/c169c04f-e136-4b66-bdb1-b72ca2d53713)
+
+   ![Post_Attachment_Server_Login_3](https://github.com/user-attachments/assets/92c3cbea-0fe9-40ae-b241-2fdcac61a89c)
