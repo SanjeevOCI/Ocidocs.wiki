@@ -197,19 +197,13 @@ As per "lsblk" command, the Logical Volume is there, but it is not pointing to a
 
 ## 11. Mount the volume permanently in /etc/fstab
 
-   1. Add the line below in /etc/fstab
+   1. Add the line below in /etc/fstab & Run the command "mount -a" to mount this volume permanently
 
    `/dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2`
 
    ![mount volume permanently in etc fstab](https://github.com/user-attachments/assets/20c18262-02c6-4f09-8610-e9d967fdf03c)
-
-
-   2. Run the command "mount -a" to mount this volume permanently
-
-             
-    ![Post_Attachment_Block_Volume_5](https://github.com/user-attachments/assets/6a42a1ff-6c60-406c-a514-42db2b3cb396)
-
-
-     Check for the files created in previous instance to confirm all files in block volume have been copied to the new instance.
+   
+   
+   Check for the files created in previous instance to confirm all files in block volume have been copied to the new instance.
 
    
