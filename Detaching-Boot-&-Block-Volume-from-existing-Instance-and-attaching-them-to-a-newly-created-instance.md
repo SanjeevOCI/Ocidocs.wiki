@@ -1,12 +1,21 @@
-# Steps to create a Block Volume & attach to a Compute Instance
+# Steps to detach Boot & Block Volume from existing Instance and attaching them to a different instance
 
-## 1. Detach the Block Volume
+## 1. Detach the Block Volume from the exiting Instance
 
-1. Navigate to Burger Menu --> Compute --> Instances --> Select the Instance --> 
+1. Navigate to Burger Menu --> Compute --> Instances --> Select the Instance --> Click on "Attached Block Volumes" to see the Block Volume attached to the existing Instance
+
+![Block_Volume_2](https://github.com/user-attachments/assets/3182e14c-e8ab-4aee-83fc-6a5e73a2f9f3)
 
 
+2. Navigate to the three dots --> iSCSI commands & information and Copy the Disconnect command.
 
-2. Enter the details - Block Volume Name, Compartment Name, Availability zone etc and click on "Create Block Volume".
+![iSCSI Disconnect Command](https://github.com/user-attachments/assets/c722b1f3-c6a6-4da5-9d07-5aa1ec2985db)
+
+
+3. Execute the copied commands in the server
+
+
+Enter the details - Block Volume Name, Compartment Name, Availability zone etc and click on "Create Block Volume".
    **Note** :- _Please ensure to create the Block volume in the same Compartment and Availability zone as the compute instance, so that it can be added to it._
 
 
