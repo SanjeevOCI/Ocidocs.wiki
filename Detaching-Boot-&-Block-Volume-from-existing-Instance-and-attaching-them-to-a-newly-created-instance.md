@@ -104,9 +104,26 @@ Attach the snapshot
 -----------------------------------------------------------------------------------------------------------------
 
 
-## 7. Login to the New Instance and sudo to Root
+## 7. Attach the Block Volume
+
+1. Login to the New Instance and sudo to Root
 
 ![Detach_Volume_21](https://github.com/user-attachments/assets/5c21dc80-233e-49e5-ae02-5aa4b42f9ee0)
+
+
+2. Navigate to Burger Menu --> Storage --> Block Volumes --> Select the Block Volume to be attached --> Select "Attached Instance" option On the left side  --> Click on "Attach to Instance" --> Select New Instance Name and click "Attach" --> Block volume is now attached to the Instance
+ 
+
+![Attach Block Volume to Instance_1](https://github.com/user-attachments/assets/52253e20-4504-45b0-a04b-21a11f11f6c3)
+
+![Attaching_Block_Volume_12062024](https://github.com/user-attachments/assets/5f64f424-1777-48c4-ab69-15a3ed62fe61)
+
+![Detach_Volume_22](https://github.com/user-attachments/assets/42c4a17e-d324-427a-8ce5-eb5c858125b9)
+
+![Detach_Volume_23](https://github.com/user-attachments/assets/7de0ef56-714d-4152-a7af-28065d84a14b)
+
+
+3. Click on the newly created Block Volume --> Select "Attached Instance" option On the left side  --> Click on "Attach to Instance" --> Select Instance Name and click "Attach" --> Block volume is now attached to the Instance
 
 
 
