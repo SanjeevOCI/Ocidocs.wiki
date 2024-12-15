@@ -42,7 +42,7 @@ Attach the snapshot
 
 -----------------------------------------------------------------------------------------------------------------
 
-## 2. Delete the Compute Instance without deleting boot volume
+## 2. Delete the Compute Instance
 
 
 1. Navigate to Burger Menu --> Compute --> Instances --> Select "computecompartment" in Compartment section --> Select the Instance --> Click on "Terminate" to delete the existing instance.
@@ -54,9 +54,9 @@ Attach the snapshot
 
 -----------------------------------------------------------------------------------------------------------------
 
-## 3. Create the New Compute Instance with mentioned requirements (Example - New Shape)
+## 3. Create the New Compute Instance
 
-1. Follow the Compute Instance creation steps to create a new Instance with the mentioned requirements --> 
+1. Follow the Compute Instance creation steps to create a new Instance with the mentioned requirements (Example - New Shape) --> 
  https://github.com/SanjeevOCI/Ocidocs/wiki/Creating-a-Compute-Instance
 
 ![Detach_Volume_8](https://github.com/user-attachments/assets/500bbb2a-9846-4ff9-8796-61fd322fee07)
@@ -74,7 +74,7 @@ Attach the snapshot
 
 -----------------------------------------------------------------------------------------------------------------
 
-## 5. Replace the Boot Volume in the New Instance with Boot Volume of Old Instance
+## 5. Replace the Boot Volume in the New Instance
 
 1. In the New Instance, Click on Boot Volume --> It will display the Boot Volume of the New Instance --> Click on "Replace Boot Volume"
 
