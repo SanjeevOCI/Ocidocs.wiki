@@ -2,7 +2,7 @@
 
 ## 1. Detach the Block Volume from the exiting Instance
 
-1. Navigate to Burger Menu --> Compute --> Instances --> Select the Instance --> Click on "Attached Block Volumes" to see the Block Volume attached to the existing Instance
+1. Navigate to Burger Menu --> Compute --> Instances --> Select "computecompartment" in Compartment section --> Select the Instance --> Click on "Attached Block Volumes" to see the Block Volume attached to the existing Instance
 
 ![Block_Volume_2](https://github.com/user-attachments/assets/3182e14c-e8ab-4aee-83fc-6a5e73a2f9f3)
 
@@ -45,16 +45,49 @@ Attach the snapshot
 ## 2. Delete the Compute Instance without deleting boot volume
 
 
-1. Click on the newly created Block Volume --> Select "Attached Instance" option On the left side  --> Click on "Attach to Instance" --> Select Instance Name and click "Attach" --> Block volume is now attached to the Instance
+1. Navigate to Burger Menu --> Compute --> Instances --> Select "computecompartment" in Compartment section --> Select the Instance --> Click on "Terminate" to delete the existing instance.
+
+2. Deselect "Permanently delete the attached boot volume" --> Click on "terminate Instance"
+
+![Detach_Volume_7](https://github.com/user-attachments/assets/bb65e995-7213-4dfa-8c90-99382b55322f)
 
 
 -----------------------------------------------------------------------------------------------------------------
 
-## 3. Create the New Compute Instance with New Shape
+## 3. Create the New Compute Instance with mentioned requirements (Example - New Shape)
+
+1. Follow the Compute Instance creation steps to create a new Instance with the mentioned requirements --> 
+ https://github.com/SanjeevOCI/Ocidocs/wiki/Creating-a-Compute-Instance
+
+![Detach_Volume_8](https://github.com/user-attachments/assets/500bbb2a-9846-4ff9-8796-61fd322fee07)
 
 
 -----------------------------------------------------------------------------------------------------------------
 
-## 4. Replace the Boot Volume
+## 4. Stop the New Compute Instance
+
+![Detach_Volume_15](https://github.com/user-attachments/assets/d0b90960-5831-4901-8ea8-c6effc7b0f47)
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+## 5. Replace the Boot Volume in the New Instance with Boot Volume of Old Instance
+
+1. In the New Instance, Click on Boot Volume --> It will display the Boot Volume of the New Instance --> Click on "Replace Boot Volume"
+
+
+![Boot Volume of New Instance](https://github.com/user-attachments/assets/1a9a57aa-f1b9-4705-bc88-d7b79ae93000)
+
+
+2. Select the Boot Volume of the deleted instance --> Click on "Save"
+
+
+![Detach_Volume_10](https://github.com/user-attachments/assets/0b18bba9-c416-4416-9696-f7f8bd57ffc4)
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+## 5.  Login to the New Instance and sudo to Root
+
 
 
