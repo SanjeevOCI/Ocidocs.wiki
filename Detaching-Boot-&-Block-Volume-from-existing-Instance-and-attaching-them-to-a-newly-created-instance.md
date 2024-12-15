@@ -8,6 +8,8 @@
 
             2) Take a count of the files in /u01 folder --> du -sh /u01
 
+
+
 1. Navigate to Burger Menu --> Compute --> Instances --> Select "computecompartment" in Compartment section --> Select the Instance --> Click on "Attached Block Volumes" to see the Block Volume attached to the existing Instance
 
 ![Block_Volume_2](https://github.com/user-attachments/assets/3182e14c-e8ab-4aee-83fc-6a5e73a2f9f3)
