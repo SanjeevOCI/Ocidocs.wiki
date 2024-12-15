@@ -66,6 +66,9 @@ Attach the snapshot
 
 ## 4. Stop the New Compute Instance
 
+
+![Detach_Volume_14](https://github.com/user-attachments/assets/e0bd4b7c-22a8-4000-8589-8dd6625a4d12)
+
 ![Detach_Volume_15](https://github.com/user-attachments/assets/d0b90960-5831-4901-8ea8-c6effc7b0f47)
 
 
@@ -81,15 +84,35 @@ Attach the snapshot
 
 
 
-2. Select the Boot Volume of the deleted instance --> Click on "Save"
+2. Select the Boot Volume of the deleted instance --> Click on "Save" --> The Old Boot Volume will get attached to the New Instance
 
 
 ![Detach_Volume_10](https://github.com/user-attachments/assets/0b18bba9-c416-4416-9696-f7f8bd57ffc4)
 
+![Detach_Volume_19](https://github.com/user-attachments/assets/c8cb1d8a-c4cf-4610-b8d8-818d4a074e2a)
+
+
 
 -----------------------------------------------------------------------------------------------------------------
 
-## 5.  Login to the New Instance and sudo to Root
+## 6. Start the New Compute Instance
+
+
+![Detach_Volume_20](https://github.com/user-attachments/assets/2e52d0d6-cdeb-4e43-a57f-0c59b6c90958)
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+
+## 7. Login to the New Instance and sudo to Root
+
+![Detach_Volume_21](https://github.com/user-attachments/assets/5c21dc80-233e-49e5-ae02-5aa4b42f9ee0)
+
+
+
+-----------------------------------------------------------------------------------------------------------------
+
+Login to the New Instance and sudo to Root
 
 
 
