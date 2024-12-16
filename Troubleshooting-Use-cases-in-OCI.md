@@ -1,4 +1,4 @@
-# Compute Instance
+# 1) Compute Instance
 
 ### 1. Unable to connect to Instance using SSH
 
@@ -14,7 +14,7 @@ Solution :- Downloaded both Public and Private SSH keys. I was able to successfu
 ![image](https://github.com/user-attachments/assets/f3adad0c-b6bd-4714-bd48-22e7d2b92380)
 
 
-### 2. "Out of capacity" error for a specific shape in the selected AD & FD
+### 2. "Out of capacity" error for a specific shape
 
 Issue :- "Out of capacity" error for a specific shape in the selected Availability domain and the fault domain, during instance creation
 
@@ -27,7 +27,7 @@ Solution :- As suggested in the error message, created the instance without spec
 
 =================================================================================
 
-# VCN
+# 2) VCN
 
 ### 1. Unable to see Subnets after VNC creation
 
