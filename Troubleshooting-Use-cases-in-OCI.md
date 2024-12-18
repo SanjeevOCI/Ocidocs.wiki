@@ -48,9 +48,9 @@ Solution :- The process id needs to be deleted after confirmation from the appli
 
 Issue :- Unable to login to Root user with password, after attaching the Boot volume to the New Instance
 
-Root Cause :- In /etc/ssh/sshd_config file, PasswordAuthentication parameter is set No
+Root Cause :- In /etc/ssh/sshd_config file, PasswordAuthentication parameter is set to **No**
 
-Solution :- In /etc/ssh/sshd_config file, set "PasswordAuthentication yes". After that, login to Root user with password is successful.
+Solution :- In /etc/ssh/sshd_config file, set "**PasswordAuthentication yes**". After that, login to Root user with password is successful.
 
 ![PasswordAuthentication_set_to_No](https://github.com/user-attachments/assets/9980d157-5912-4b73-88dc-8d144c4c7816)
 
