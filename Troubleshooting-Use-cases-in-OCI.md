@@ -25,6 +25,35 @@ Root Cause :- There is not enough capacity for the listed shape in the selected 
 
 Solution :- As suggested in the error message, created the instance without specifying a fault domain
 
+
+
+### 3. "Target is busy" error while unmounting mounted volume
+
+Issue :- "Target is busy" error is coming while trying to unmount a mounted volume in the server
+
+![Mounted Volume](https://github.com/user-attachments/assets/9b97773a-4fad-40c1-adc9-f755739fbc7d)
+
+![Target is Busy Error](https://github.com/user-attachments/assets/0fda398a-259a-4966-abd3-86e9d868e602)
+
+
+Root Cause :- There is a process id attached to the mounted volume, which is preventing it from getting unmounted.
+
+Solution :- The process id needs to be deleted after confirmation from the application team. Once deleted, the mount volume can be unmounted
+
+![Mounted_Volume_unmounted](https://github.com/user-attachments/assets/95c63027-35ff-4401-9120-a25ef42f0999)
+
+
+
+### 4. Root login failed post Boot volume attachment to New Instance
+
+Issue :- Unable to login to Root user with password, after attaching the Boot volume to the New Instance
+
+Root Cause :- In /etc/ssh/sshd_config file, PasswordAuthentication parameter is set No
+
+Solution :- In /etc/ssh/sshd_config file, set "PasswordAuthentication yes". After that, login to Root user with password is successful.
+
+![PasswordAuthentication_set_to_No](https://github.com/user-attachments/assets/9980d157-5912-4b73-88dc-8d144c4c7816)
+
 =================================================================================
 
 # 2) VCN
