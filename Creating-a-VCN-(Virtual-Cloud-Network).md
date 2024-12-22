@@ -1,6 +1,6 @@
 # Steps to create a VCN
 
-Step 1 :- Go to Oracle Cloud --> Burger Menu --> Networking --> Virtual Cloud Networks --> Select "_networkcompartment_" in Compartment section
+Step 1 :- Navigate to Oracle Cloud --> Burger Menu --> Networking --> Virtual Cloud Networks --> Select "_networkcompartment_" in Compartment section
 
 ![image](https://github.com/user-attachments/assets/b133bcd9-5c89-4539-8c5d-e605dd5ad9ed)
 
