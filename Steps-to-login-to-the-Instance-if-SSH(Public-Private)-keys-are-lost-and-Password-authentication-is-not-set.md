@@ -1,17 +1,22 @@
-# Steps to login to the Instance if SSH keys are lost are Password login not enabled
+# Steps to login to the Instance if SSH(Public/Private) keys are lost and Password authentication is not set.
 
-## 1. Login to Instance and click on Cloud Shell
+There are 2 solutions to address the instance login issue:
 
-**Note**:- Before detaching the Block volume, Please follow the below steps to ensure that the block volume data can be validated in the new instance
+1) If the problematic instance (Instance 1) is in the same subnet (part of same VCN) as another healthy instance (Instance 2), then we can use the healthy instance to reach the problematic instance.
 
-            1) Add a test file in the mounted folder /u01
+2) If problematic instance is not connected to any other instance, we need to use the Cloud Shell feature.
 
-            2) Take a count of the files in /u01 folder --> du -sh /u01
+**Note**:- The recommended solution is to use the Cloud Shell feature
+
+
+## 1. Using Cloud Shell feature to connect to the problematic instance.
 
 
 
-1. Navigate to Burger Menu --> Compute --> Instances --> Select "computecompartment" in Compartment section --> Select the Instance --> Click on "Attached Block Volumes" to see the Block Volume attached to the existing Instance
+Login to Instance and click on Cloud Shell
 
+
+1. Navigate to Burger Menu --> Compute --> Instances --> Select the Instance --> Click on Cloud Shell
 
 
 ![01_Instance_Created](https://github.com/user-attachments/assets/ea34550c-97ef-4a14-9d96-41e83c21b2a1)
@@ -68,7 +73,9 @@
 
 ![26_Create Console Connection_21](https://github.com/user-attachments/assets/3b5f7f13-c4f7-42ee-9590-7119bd4c308f)
 
+----------------------------------------------------------------------------------------------------------------------
 
+## 2. Using a healthy instance in the same subnet to reach the problematic instance.
 
 
 
