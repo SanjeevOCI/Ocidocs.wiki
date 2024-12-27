@@ -2,5 +2,6 @@
 # OCI Architecture Diagram using DRAW.IO
 
 
+![OCI Architecture_Diagram](https://github.com/user-attachments/assets/eb839956-53cd-43d4-8b1b-4951cdb6e0e5)
 
-![OCI Architecture_Diagram](https://github.com/user-attachments/assets/6f675ee3-5560-4020-863d-bd4f5c26f299)
+
