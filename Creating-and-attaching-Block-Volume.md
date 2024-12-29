@@ -5,6 +5,7 @@
 1. Navigate to Burger Menu --> Storage --> Block Volumes --> Create Block Volume
 
 ![Block_Volume_Creation_1](https://github.com/user-attachments/assets/113a5fa4-3001-4079-a884-1f0c76f9dd3b)
+
 ![Block_Volume_Creation_2](https://github.com/user-attachments/assets/fb658ca1-189a-4df4-8586-ff8a9172f6d0)
 
 
@@ -13,8 +14,11 @@
    **Note** :- _Please ensure to create the Block volume in the same Compartment and Availability zone as the compute instance, so that it can be added to it._
 
 ![Block_Volume_Creation_3](https://github.com/user-attachments/assets/5a060da8-10f4-4a28-a9e8-44a6b19f3eca)
+
 ![Block_Volume_Creation_4](https://github.com/user-attachments/assets/576738de-2e58-4e0e-aca3-dd7b5faac062)
+
 ![Block_Volume_Creation_5](https://github.com/user-attachments/assets/1b82a84f-3e0b-4f76-a8a9-c594848ae457)
+
 ![Block_Volume_Creation_6](https://github.com/user-attachments/assets/6cc2095f-bf7f-438c-b6b5-796204d48401)
 
 
