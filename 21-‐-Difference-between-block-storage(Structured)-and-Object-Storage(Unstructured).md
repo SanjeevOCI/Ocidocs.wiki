@@ -1,83 +1,48 @@
 ## Difference between block storage(Structured) and Object Storage(Unstructured)
 
+Block storage and object storage are two different types of data storage architectures used in cloud computing and data centers. They serve different purposes and have distinct characteristics. Here's a comparison between block storage (structured) and object storage (unstructured):
 
-To create an alarm in Oracle Cloud Infrastructure (OCI) that triggers when the CPU or memory utilization exceeds 70% for an instance with 1 CPU and 1 GB of memory, follow these steps:
+### Block Storage (Structured)
 
-### Steps to Create an Alarm in OCI
+**Definition**: Block storage divides data into fixed-sized blocks and stores them as separate pieces. Each block has a unique identifier, and the storage system manages these blocks.
 
-1. **Log in to the OCI Console**:
-   - Open the Oracle Cloud Infrastructure Console and log in with your credentials.
+**Characteristics**:
+- **Structured Data**: Suitable for structured data that requires fast and consistent access.
+- **Performance**: High performance with low latency, making it ideal for databases, virtual machines, and applications that require frequent read/write operations.
+- **File Systems**: Requires a file system (e.g., NTFS, ext4) to manage the blocks and organize data.
+- **Access**: Data is accessed via block-level protocols such as iSCSI or Fibre Channel.
+- **Use Cases**: Databases, virtual machine disks, transactional applications, and high-performance applications.
 
-2. **Navigate to Monitoring**:
-   - In the OCI Console, go to the "Observability & Management" section.
-   - Click on "Monitoring".
+**Example in OCI**:
+- **OCI Block Volumes**: Provides persistent block storage for OCI compute instances. You can attach and detach block volumes to instances as needed.
 
-3. **Create an Alarm**:
-   - Click on "Alarms" in the left-hand menu.
-   - Click on the "Create Alarm" button.
+### Object Storage (Unstructured)
 
-4. **Configure the Alarm for CPU Utilization**:
-   - **Alarm Name**: Enter a name for the alarm, e.g., `CPUUtilizationAlarm`.
-   - **Compartment**: Select the compartment where your instance is located.
-   - **Metric Namespace**: Select `oci_computeagent` (this namespace contains metrics for compute instances).
-   - **Metric Name**: Select `CpuUtilization`.
-   - **Resource**: Select the specific instance you want to monitor.
-   - **Statistic**: Select `Mean`.
-   - **Interval**: Set the interval to `5 minutes`.
-   - **Trigger Rule**: Set the condition to `Greater than` and the threshold to `70`.
-   - **Trigger Delay**: Set the trigger delay to `5 minutes`.
+**Definition**: Object storage stores data as objects, which include the data itself, metadata, and a unique identifier. Objects are stored in a flat address space, typically within a bucket.
 
-5. **Set Notifications**:
-   - **Destination**: Select an existing notification topic or create a new one to receive alerts.
-   - **Message Format**: Choose the format for the notification message.
+**Characteristics**:
+- **Unstructured Data**: Suitable for unstructured data such as multimedia files, backups, logs, and large datasets.
+- **Scalability**: Highly scalable, allowing for the storage of vast amounts of data without the need for a hierarchical file system.
+- **Metadata**: Each object can have extensive metadata, which can be used for indexing and searching.
+- **Access**: Data is accessed via HTTP/HTTPS protocols using RESTful APIs.
+- **Durability**: Designed for high durability and availability, often with built-in redundancy and data replication.
+- **Use Cases**: Backup and archival, content distribution, big data analytics, and storing large files.
 
-6. **Advanced Options** (Optional):
-   - **Severity**: Set the severity level of the alarm (e.g., Critical, Warning).
-   - **Repeat Notification**: Configure if you want to receive repeated notifications.
+**Example in OCI**:
+- **OCI Object Storage**: Provides scalable and durable storage for unstructured data. You can create buckets to store objects and access them via RESTful APIs.
 
-7. **Review and Create**:
-   - Review the alarm configuration.
-   - Click on the "Create Alarm" button to create the alarm.
+### Comparison Table
 
-8. **Repeat for Memory Utilization**:
-   - Follow the same steps to create another alarm for memory utilization.
-   - **Alarm Name**: Enter a name for the alarm, e.g., `MemoryUtilizationAlarm`.
-   - **Metric Namespace**: Select `oci_computeagent`.
-   - **Metric Name**: Select `MemoryUtilization`.
-   - **Resource**: Select the specific instance you want to monitor.
-   - **Statistic**: Select `Mean`.
-   - **Interval**: Set the interval to `5 minutes`.
-   - **Trigger Rule**: Set the condition to `Greater than` and the threshold to `70`.
-   - **Trigger Delay**: Set the trigger delay to `5 minutes`.
+| Feature                | Block Storage (Structured)       | Object Storage (Unstructured)       |
+|------------------------|----------------------------------|-------------------------------------|
+| Data Type              | Structured                       | Unstructured                        |
+| Performance            | High performance, low latency    | Scalable, high durability           |
+| Access Protocols       | Block-level (iSCSI, Fibre Channel)| HTTP/HTTPS (RESTful APIs)           |
+| File System            | Requires a file system           | No file system required             |
+| Metadata               | Limited metadata                 | Extensive metadata                  |
+| Use Cases              | Databases, VMs, transactional apps| Backups, archives, large files, big data |
+| Example in OCI         | OCI Block Volumes                | OCI Object Storage                  |
 
-### Example Configuration
+### Conclusion
 
-Here is an example configuration for the CPU utilization alarm:
-
-- **Alarm Name**: `CPUUtilizationAlarm`
-- **Compartment**: `YourCompartment`
-- **Metric Namespace**: `oci_computeagent`
-- **Metric Name**: `CpuUtilization`
-- **Resource**: `YourInstanceOCID`
-- **Statistic**: `Mean`
-- **Interval**: `5 minutes`
-- **Trigger Rule**: `Greater than 70`
-- **Trigger Delay**: `5 minutes`
-- **Notification Topic**: `YourNotificationTopic`
-
-And for the memory utilization alarm:
-
-- **Alarm Name**: `MemoryUtilizationAlarm`
-- **Compartment**: `YourCompartment`
-- **Metric Namespace**: `oci_computeagent`
-- **Metric Name**: `MemoryUtilization`
-- **Resource**: `YourInstanceOCID`
-- **Statistic**: `Mean`
-- **Interval**: `5 minutes`
-- **Trigger Rule**: `Greater than 70`
-- **Trigger Delay**: `5 minutes`
-- **Notification Topic**: `YourNotificationTopic`
-
-### Summary
-
-By following these steps, you can create alarms in OCI that monitor the CPU and memory utilization of your instance and trigger notifications when the utilization exceeds 70% for a duration of 5 minutes. This ensures that you are alerted to potential performance issues with your instance in a timely manner.
+Both block storage and object storage have their unique advantages and are suited for different use cases. Block storage is ideal for applications requiring high performance and low latency, while object storage is perfect for storing large amounts of unstructured data with high durability and scalability. Understanding the differences between these storage types helps in choosing the right storage solution for your specific needs in Oracle Cloud Infrastructure (OCI) or any other cloud environment.
