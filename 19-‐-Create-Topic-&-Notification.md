@@ -1,57 +1,51 @@
 ## Create Topic & Notification
 
 
-1. Click on the burger menu and select Notification under Developer Services
+1. Click on the burger menu --> Navigate Developer Services --> Click on Notification
+
+Note :- Always create a Topic in the **Root compartment**, so that it can be used for services in any compartment
+
+![Craete_Topic_Notification_1](https://github.com/user-attachments/assets/c8836ca6-e759-4b39-8ab8-b6d37c9838bb)
 
 
 
-Select Topic and click on Create Title option
+2. Click on "Create Topic" --> Give a Topic Name and Description --> Click on Create
+
+![Create_Topic_Notification_2](https://github.com/user-attachments/assets/47d4de24-afe2-4b87-b30c-f5f67d68290a)
+
+![Create_Topic_Notification_3](https://github.com/user-attachments/assets/55c204d7-8cf9-48cc-8a19-92bb60b2288f)
 
 
 
-Fill all the details and (always) select Root compartment, and click on create.
+3. The new Topic has been created in the Root Compartment.
+
+![Create_Topic_Notification_4](https://github.com/user-attachments/assets/a6076de6-acb6-4168-ab5e-97375e232ab4)
 
 
 
-Topic is created.
+4. Click on the created topic --> Scroll down to "Subscription" section --> Click on "Create Subscription"
+
+![Create_Topic_Notification_5](https://github.com/user-attachments/assets/24dc2fc7-78d6-41d7-b46d-842dc33b0fa1)
 
 
 
-Scroll down below select Subscription under Resources, and click on create subscription
+5. Select Protocol as "Email" (Options - Email or SMS) --> Enter a valid email address like Gmail --> Click "Create"
+
+![Create_Topic_Notification_6](https://github.com/user-attachments/assets/ff1635cc-eb0c-4cbe-bba7-1bdefb163c94)
 
 
+6. The subscription has been created. However, it needs to be confirmed
 
-Select Protocol for Topic (like - Email/SMS) and click on create.
-
-
-
-Now, confirm subscription
+![Create_Topic_Notification_7](https://github.com/user-attachments/assets/8c34230b-b86d-453e-9f92-3a59b34d2d96)
 
 
+7. Go the email and confirm subscription 
+
+![Create_Topic_Notification_8](https://github.com/user-attachments/assets/fae69529-656e-4434-b592-f5d11a3a6885)
+
+![Create_Topic_Notification_9](https://github.com/user-attachments/assets/d8d11078-5f68-47dc-84a7-062e60c99324)
 
 
+8. The subscription has been created
 
-Subscription is created.
-
-
-
-
-
-Pages 28
-Find a page…
-Home
-1. OCI Account Creation
-10. Disk Usage Check Script
-11. Designing with Draw.io
-12. Resizing Block Volumes
-13. Management of Boot Volume
-14. Homogeneous keys pair vs Heterogeneous key pair
-15. Object storage configuration
-16. API connectivity and connecting Object storage with compute
-17. Connecting Oracle Cloud Shell to Internal Network
-18. Backup Policy for Volumes
-19. Allowing ICMP in Security list within same subnet(Self ‐Rule)
-2. VCN creation using VCN wizard
-20. Replace 0.0.0.0 0 to your public IP for access
-21. Vault use in OCI
-Clone this wiki locally
+![Create_Topic_Notification_10](https://github.com/user-attachments/assets/da0057ce-5805-4e42-a3eb-32206c4e8248)
