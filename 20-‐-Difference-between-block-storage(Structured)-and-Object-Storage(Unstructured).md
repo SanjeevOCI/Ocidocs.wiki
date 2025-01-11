@@ -1,0 +1,1 @@
+## Difference between block storage(Structured) and Object Storage(Unstructured)
