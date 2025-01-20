@@ -85,6 +85,14 @@ Solution :- Old VCN deleted. Created New VCN in the correct compartment - Networ
 =================================================================================
 
 
+### 5. Getting Connection timed out when connecting to any instance through Putty.
+
+Root Cause :- In the Security List for the VCN, Ingress rule was set for the Old IP of the user system
+
+Solution :- Update the Ingress rule with the current IP of the user system
+
+
+![Connection_Timed_Out_Putty](https://github.com/user-attachments/assets/7bdb0429-f7c4-41a5-976c-b3fb02885eff)
 
 
 
