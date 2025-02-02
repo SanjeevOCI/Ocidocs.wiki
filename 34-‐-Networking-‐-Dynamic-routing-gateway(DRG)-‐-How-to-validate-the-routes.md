@@ -1,4 +1,3 @@
-Networking - Dynamic routing gateway(DRG) - How to validate the routes
 
 1. Navigate to Burger Menu --> Networking --> Customer Connectivity --> Dynamic routing gateway --> Select "HUB-SPOKE-DRG"
 
@@ -39,7 +38,7 @@ b) In the Route Distribution table, "Match all" means that it will match any CID
 ![DRG_Validate_Routes_11](https://github.com/user-attachments/assets/14addfc6-e8b3-4b13-ad75-0fe12299ea99)
 
 
-5. Click on "Refresh Table" in the route rules to refresh the list of subnets. Now the newly created Private Subnet in Spoke VCN is visible in the route table.
+5. Click on "Refresh Table" in the route rules to refresh the list of subnets. Now the newly created Private Subnet in Spoke VCN is automatically part of the route table.
 
 ![DRG_Validate_Routes_12](https://github.com/user-attachments/assets/870d5e8f-80c0-42ff-8129-dd3e9f63d345)
 
