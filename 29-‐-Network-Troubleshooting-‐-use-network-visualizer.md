@@ -16,4 +16,11 @@ Network Troubleshooting - use network visualizer
 
 
 
+3. Let us  run a test analysis
+
+![Network_Visualizer_5](https://github.com/user-attachments/assets/836bed64-0bf5-41b6-87c1-90a35ece7e80)
+
+![Network_Visualizer_6](https://github.com/user-attachments/assets/a1e4fdd5-703d-4a9d-bd0f-eecf847da244)
+
+![Network_Visualizer_7](https://github.com/user-attachments/assets/2a0265dd-8231-477e-b3b7-50590b7adc60)
 
