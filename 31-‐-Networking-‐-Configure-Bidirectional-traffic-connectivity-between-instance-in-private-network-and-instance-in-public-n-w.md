@@ -1,6 +1,6 @@
-Objective :- From JumpServer (public subnet), we need to reach to ApplicationServer1(private subnet). Also Ping and telnet operations should be working.
+Objective :- From JumpServer1 (public subnet), we need to reach to ApplicationServer1(private subnet). Also Ping and telnet operations should be working.
 
-![31_Configure Bidirectional traffic connectivity_01](https://github.com/user-attachments/assets/455834f4-82ed-4e9a-a672-d82dab7897f2)
+![31_Configure Bidirectional traffic connectivity_11](https://github.com/user-attachments/assets/0d923f54-9630-4988-8394-a2bfc23033ae)
 
 ![31_Configure Bidirectional traffic connectivity_1](https://github.com/user-attachments/assets/687a1d80-1d9d-48cb-8c95-0228a3caef52)
 
