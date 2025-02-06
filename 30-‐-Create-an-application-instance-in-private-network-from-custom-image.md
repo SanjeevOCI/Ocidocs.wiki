@@ -18,7 +18,7 @@
 ![Create_Custom_Image_6](https://github.com/user-attachments/assets/8cdfadfe-9961-485c-8822-0460c819ee22)
 
 
-3. Create a New Instance "ApplicationServer_1" by selecting this custom image as shown below
+3. Create a New Instance "ApplicationServer_1" by selecting this custom image as shown below. Also create the instance in private subnet.
 
 ![Create_Custom_Image_7](https://github.com/user-attachments/assets/2c908612-7ed7-4320-906c-0e993f4b0154)
 
