@@ -41,6 +41,7 @@
 
      `oci cli -v`
 
+
      `oci compute instance get --instance-id ocid1.instance.oc1.iad.anuwcljsdal6jricawmf33prlow3g57dgs7ewxdqqzc75bqssdgj4ppebulq`
 
 ![OCI_Code_Editor_Overview_10](https://github.com/user-attachments/assets/9d523c77-46ec-4b49-a94c-97cf59f6af37)
