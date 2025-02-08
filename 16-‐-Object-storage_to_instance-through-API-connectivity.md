@@ -16,21 +16,57 @@ Objective- API connectivity between Object Storage and a Compute instance in Ora
 
 ![16_Object storage_to_instance_API connectivity_7](https://github.com/user-attachments/assets/763c601c-52e2-49c8-bd18-b194cf54d6fa)
 
-![OCI CLI Install_1](https://github.com/user-attachments/assets/7cf77a22-4836-463e-8d1b-f97ef3ea553a)
 
-![OCI CLI Install_2](https://github.com/user-attachments/assets/0b42a798-7c67-4745-9930-cb43f4be7033)
 
-![OCI CLI Install_3](https://github.com/user-attachments/assets/9404ca4a-fba0-4646-a417-a39f9804adbe)
+![New_Server_1](https://github.com/user-attachments/assets/6a514453-eec3-4941-ab2e-6b78a86cc600)
 
-![OCI CLI Install_4](https://github.com/user-attachments/assets/facb727b-09e2-4812-921a-5f2c343035c5)
+![Successful_Ping_Telnet](https://github.com/user-attachments/assets/252ac7db-eaf9-4053-8f80-7ab20d00396c)
 
-![OCI CLI Install_5](https://github.com/user-attachments/assets/a83f1954-df9b-4fdd-b01b-5f6519d67dc6)
+![Privkey_1](https://github.com/user-attachments/assets/ad001460-7a91-4cd0-8616-fde5b0ffb519)
 
-![OCI CLI Install_6](https://github.com/user-attachments/assets/7cb50f8a-9475-42c9-bf72-e600991abed3)
+![Privkey_2](https://github.com/user-attachments/assets/9ec46b82-14ff-49c6-8042-410037da3164)
 
-![OCI CLI Install_7](https://github.com/user-attachments/assets/4b3d656b-5349-4ea8-898e-18d793954737)
+![Successful_login_Application_Server](https://github.com/user-attachments/assets/ec7424e4-ce5f-422d-90f6-c64d819ddd24)
 
-![OCI CLI Install_8](https://github.com/user-attachments/assets/5f529165-1c92-4536-8097-a41f8e170124)
+![Successful_Ping_Application_to_Bastion_server](https://github.com/user-attachments/assets/1b0de38d-da3c-4a08-9dca-86f471f9d94b)
+
+![OCI CLI Install_1](https://github.com/user-attachments/assets/f2b41ba7-58c5-4d85-8399-bff4a16c7d8e)
+
+![OCI CLI Install_2](https://github.com/user-attachments/assets/1ed9a88e-8f2c-4025-b8de-accf1952e90d)
+
+![OCI CLI Install_3](https://github.com/user-attachments/assets/39f0e377-e3c4-402f-96d4-5ebfdac9f798)
+
+![Create_Bucket_1](https://github.com/user-attachments/assets/0066a654-c884-4522-88f4-cbdb593455cf)
+
+![Create_Bucket_2](https://github.com/user-attachments/assets/c098e551-52e6-462b-ba1f-bdd6160c4e20)
+
+![Create_Bucket_3](https://github.com/user-attachments/assets/eb4c27d5-81a7-4564-874d-1483228ce50d)
+
+![OCI CLI Install_4](https://github.com/user-attachments/assets/20b29aa0-d3d7-4dec-a3a0-324af9691230)
+
+![OCI CLI Install_5](https://github.com/user-attachments/assets/c982ab5b-3588-4ee7-820c-9773cee5fb5d)
+
+![API_Connectivity_12](https://github.com/user-attachments/assets/ace150f1-13d7-4dff-bb71-a7c684bd8872)
+
+![API_Connectivity_12_1](https://github.com/user-attachments/assets/b88e5085-aaa9-461e-93f7-15a6b5578843)
+
+![API_Connectivity_13](https://github.com/user-attachments/assets/6737ef3a-b673-4662-88ca-a0080324ace7)
+
+![OCI CLI Install_6](https://github.com/user-attachments/assets/da55cd38-7c31-4193-8597-50d5921f9c8d)
+
+![OCI CLI Install_7](https://github.com/user-attachments/assets/c866aa6e-4e15-46b2-8512-94fcd27946ec)
+
+![Add_API_Key](https://github.com/user-attachments/assets/8ad1a4c2-baf5-42b7-b4e2-eaa9e9cb966c)
+
+![Add_API_Key_2](https://github.com/user-attachments/assets/1ac0cd0b-e404-4377-981e-273321d3e60b)
+
+![Add_API_Key_3](https://github.com/user-attachments/assets/54187050-8ac7-4dc7-ace8-67b5c50334f4)
+
+![OCI CLI Install_8](https://github.com/user-attachments/assets/ff59a5be-b80d-4297-bd17-e8d68e99bd1c)
+
+![Sample file uploaded to bucket](https://github.com/user-attachments/assets/219a9ffc-a130-4949-8c24-9ad9f8255f10)
+
+
 
 
 
