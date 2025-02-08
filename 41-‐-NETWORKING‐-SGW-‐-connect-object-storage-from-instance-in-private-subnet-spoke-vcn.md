@@ -1,0 +1,1 @@
+NETWORKING‐ SGW ‐ connect object storage from instance in private subnet spoke vcn
