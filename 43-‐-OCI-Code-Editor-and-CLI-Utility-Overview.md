@@ -37,10 +37,9 @@
 
 4. Run the OCI CLI commands. Example - OCI CLI command to get Instance details of Application-Server-1 using OCID instance
 
-![OCI_Code_Editor_Overview_9](https://github.com/user-attachments/assets/db23e4a6-3d09-4f02-aea7-611c653b26fc)
-
      `oci cli -v`
 
+![OCI_Code_Editor_Overview_9](https://github.com/user-attachments/assets/db23e4a6-3d09-4f02-aea7-611c653b26fc)
 
      `oci compute instance get --instance-id ocid1.instance.oc1.iad.anuwcljsdal6jricawmf33prlow3g57dgs7ewxdqqzc75bqssdgj4ppebulq`
 
