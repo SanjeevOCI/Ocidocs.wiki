@@ -1,4 +1,4 @@
-### 1. Connect to the Application server through the Bastion Server
+### 1. Connect to the Application server
 
 Connect to the Application server through the Bastion Server
 
