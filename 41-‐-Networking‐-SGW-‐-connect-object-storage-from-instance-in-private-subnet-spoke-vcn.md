@@ -9,3 +9,43 @@
 
 ![Privkey_2](https://github.com/user-attachments/assets/9ec46b82-14ff-49c6-8042-410037da3164)
 
+![Successful_login_Application_Server](https://github.com/user-attachments/assets/ec7424e4-ce5f-422d-90f6-c64d819ddd24)
+
+![Successful_Ping_Application_to_Bastion_server](https://github.com/user-attachments/assets/1b0de38d-da3c-4a08-9dca-86f471f9d94b)
+
+![Create_Bucket_1](https://github.com/user-attachments/assets/0066a654-c884-4522-88f4-cbdb593455cf)
+
+![Create_Bucket_2](https://github.com/user-attachments/assets/c098e551-52e6-462b-ba1f-bdd6160c4e20)
+
+![Create_Bucket_3](https://github.com/user-attachments/assets/eb4c27d5-81a7-4564-874d-1483228ce50d)
+
+![OCI CLI Install_1](https://github.com/user-attachments/assets/f2b41ba7-58c5-4d85-8399-bff4a16c7d8e)
+
+![OCI CLI Install_2](https://github.com/user-attachments/assets/1ed9a88e-8f2c-4025-b8de-accf1952e90d)
+
+![OCI CLI Install_3](https://github.com/user-attachments/assets/39f0e377-e3c4-402f-96d4-5ebfdac9f798)
+
+![OCI CLI Install_4](https://github.com/user-attachments/assets/20b29aa0-d3d7-4dec-a3a0-324af9691230)
+
+![Add_API_Key](https://github.com/user-attachments/assets/8ad1a4c2-baf5-42b7-b4e2-eaa9e9cb966c)
+
+![Add_API_Key_2](https://github.com/user-attachments/assets/1ac0cd0b-e404-4377-981e-273321d3e60b)
+
+![Add_API_Key_3](https://github.com/user-attachments/assets/54187050-8ac7-4dc7-ace8-67b5c50334f4)
+
+![Sample file uploaded to bucket](https://github.com/user-attachments/assets/219a9ffc-a130-4949-8c24-9ad9f8255f10)
+
+![OCI CLI Install_5](https://github.com/user-attachments/assets/c982ab5b-3588-4ee7-820c-9773cee5fb5d)
+
+![OCI CLI Install_6](https://github.com/user-attachments/assets/da55cd38-7c31-4193-8597-50d5921f9c8d)
+
+![OCI CLI Install_7](https://github.com/user-attachments/assets/c866aa6e-4e15-46b2-8512-94fcd27946ec)
+
+![OCI CLI Install_8](https://github.com/user-attachments/assets/ff59a5be-b80d-4297-bd17-e8d68e99bd1c)
+
+
+
+
+
+
+
