@@ -38,7 +38,7 @@ Go to the Private-Subnet in the Spoke VCN --> Select "the associated Route Table
 ![42_Connect Private Instance with Internet_9](https://github.com/user-attachments/assets/f16b7ffb-1b34-4a46-a7ad-48a2890fe8d6)
 
 
-### 5. Ping google.com from Application server again
+### 5. Ping to google.com working
 
 Ping google.com from Application server instance again. We can see that the Ping is NOW working
 
