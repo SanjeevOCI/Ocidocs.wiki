@@ -21,7 +21,8 @@
 ![OCI_Code_Editor_Overview_5](https://github.com/user-attachments/assets/904ce128-c5c1-4d91-a631-e6eceefa754c)
 
 
-![OCI_Code_Editor_Overview_6](https://github.com/user-attachments/assets/55c33032-90a5-4cb7-ae76-56c397286178)
+![OCI_Code_Editor_Overview_6](https://github.com/user-attachments/assets/ba93107f-6872-48fd-8c55-2e32955a0e60)
+
 
 
 
