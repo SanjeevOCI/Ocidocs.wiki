@@ -1,5 +1,7 @@
 
-1. Navigate to Developer Tools --> Code Editor
+### 1. Navigate to Code Editor
+
+Navigate to Developer Tools --> Code Editor
 
 
 ![OCI_Code_Editor_Overview_1](https://github.com/user-attachments/assets/ef3ccf97-287b-49a4-9ee9-040a36cc14d4)
@@ -9,7 +11,10 @@
 
 
 
-2. Click on Explorer on the Left side --> Create a Folder "Test_Folder" --> Inside folder, create a shell script - TestScript.sh --> Add shell script code and save.
+
+### 2. Create New Folder & shell script
+
+Click on Explorer on the Left side --> Create a Folder "Test_Folder" --> Inside folder, create a shell script - TestScript.sh --> Add shell script code and save.
 
 
 ![OCI_Code_Editor_Overview_3](https://github.com/user-attachments/assets/91b95d2d-3b17-4c2a-b082-54665873ec73)
@@ -26,7 +31,9 @@
 
 
 
-3. Right-Click on the TestScript.sh --> Select "Open in Integrated Terminal" Create a Folder --> Run the shell script code.
+### 3. Run the shell script code.
+
+Right-Click on the TestScript.sh --> Select "Open in Integrated Terminal" Create a Folder --> Run the shell script code.
 
 ![OCI_Code_Editor_Overview_7](https://github.com/user-attachments/assets/49c3ab37-a31e-4ded-9075-bc13aaa272a1)
 
@@ -35,9 +42,16 @@
 
 
 
-4. Run the OCI CLI commands. Example - OCI CLI command to get Instance details of Application-Server-1 using OCID instance
+
+### 4. Run the OCI CLI commands
+
+Run the OCI CLI commands
+
+a) Get OCI CLI Version
 
      `oci cli -v`
+
+b) OCI CLI command to get Instance details of Application-Server-1 using OCID instance
 
 ![OCI_Code_Editor_Overview_9](https://github.com/user-attachments/assets/db23e4a6-3d09-4f02-aea7-611c653b26fc)
 
