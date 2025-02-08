@@ -29,7 +29,7 @@
 
 Use the policy defined below
 
-`Allow service objectstorage-us-ashburn-1 to use keys in compartment computecompartment`
+         `Allow service objectstorage-us-ashburn-1 to use keys in compartment computecompartment`
 
 ![22_Encrypt Object storage with Custom Keys_8](https://github.com/user-attachments/assets/b66d45e5-5adc-4766-9d55-4f7a8f55e845)
 
