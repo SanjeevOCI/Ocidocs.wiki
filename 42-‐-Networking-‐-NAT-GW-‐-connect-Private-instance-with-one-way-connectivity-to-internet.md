@@ -1,0 +1,1 @@
+Networking - NAT GW - connect Private instance with one way connectivity to internet
