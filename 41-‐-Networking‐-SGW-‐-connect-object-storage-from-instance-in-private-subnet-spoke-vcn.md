@@ -13,17 +13,17 @@
 
 ![Successful_Ping_Application_to_Bastion_server](https://github.com/user-attachments/assets/1b0de38d-da3c-4a08-9dca-86f471f9d94b)
 
-![Create_Bucket_1](https://github.com/user-attachments/assets/0066a654-c884-4522-88f4-cbdb593455cf)
-
-![Create_Bucket_2](https://github.com/user-attachments/assets/c098e551-52e6-462b-ba1f-bdd6160c4e20)
-
-![Create_Bucket_3](https://github.com/user-attachments/assets/eb4c27d5-81a7-4564-874d-1483228ce50d)
-
 ![OCI CLI Install_1](https://github.com/user-attachments/assets/f2b41ba7-58c5-4d85-8399-bff4a16c7d8e)
 
 ![OCI CLI Install_2](https://github.com/user-attachments/assets/1ed9a88e-8f2c-4025-b8de-accf1952e90d)
 
 ![OCI CLI Install_3](https://github.com/user-attachments/assets/39f0e377-e3c4-402f-96d4-5ebfdac9f798)
+
+![Create_Bucket_1](https://github.com/user-attachments/assets/0066a654-c884-4522-88f4-cbdb593455cf)
+
+![Create_Bucket_2](https://github.com/user-attachments/assets/c098e551-52e6-462b-ba1f-bdd6160c4e20)
+
+![Create_Bucket_3](https://github.com/user-attachments/assets/eb4c27d5-81a7-4564-874d-1483228ce50d)
 
 ![OCI CLI Install_4](https://github.com/user-attachments/assets/20b29aa0-d3d7-4dec-a3a0-324af9691230)
 
