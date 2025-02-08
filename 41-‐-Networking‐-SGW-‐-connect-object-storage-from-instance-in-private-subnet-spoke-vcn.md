@@ -27,15 +27,15 @@
 
 ![OCI CLI Install_4](https://github.com/user-attachments/assets/20b29aa0-d3d7-4dec-a3a0-324af9691230)
 
+![OCI CLI Install_5](https://github.com/user-attachments/assets/c982ab5b-3588-4ee7-820c-9773cee5fb5d)
+
+![OCI CLI Install_6](https://github.com/user-attachments/assets/da55cd38-7c31-4193-8597-50d5921f9c8d)
+
 ![Add_API_Key](https://github.com/user-attachments/assets/8ad1a4c2-baf5-42b7-b4e2-eaa9e9cb966c)
 
 ![Add_API_Key_2](https://github.com/user-attachments/assets/1ac0cd0b-e404-4377-981e-273321d3e60b)
 
 ![Add_API_Key_3](https://github.com/user-attachments/assets/54187050-8ac7-4dc7-ace8-67b5c50334f4)
-
-![OCI CLI Install_5](https://github.com/user-attachments/assets/c982ab5b-3588-4ee7-820c-9773cee5fb5d)
-
-![OCI CLI Install_6](https://github.com/user-attachments/assets/da55cd38-7c31-4193-8597-50d5921f9c8d)
 
 ![OCI CLI Install_7](https://github.com/user-attachments/assets/c866aa6e-4e15-46b2-8512-94fcd27946ec)
 
