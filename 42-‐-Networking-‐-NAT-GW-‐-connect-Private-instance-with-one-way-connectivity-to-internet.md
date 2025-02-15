@@ -11,6 +11,8 @@ Objective :- Establish One-Way connectivity to Internet from the Private Instanc
 
 Connect to the Application server through the Bastion Server
 
+`ssh -i /home/opc/keys/privkey.pem opc@10.0.1.251`
+
 ![Successful_login_Application_Server](https://github.com/user-attachments/assets/a25f92ef-8d9a-427d-8764-5f84ad9d4584)
 
 
