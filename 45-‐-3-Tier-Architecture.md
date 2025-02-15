@@ -51,7 +51,7 @@ A 3-tier architecture is a well-established software architecture pattern that s
 
 ### Example Architecture Diagram
 
-Here is an example of how you can set up a 3-tier architecture in OCI:
+Here is an example of how we can set up a 3-tier architecture in OCI:
 
 ```
 +---------------------+       +---------------------+       +---------------------+
@@ -97,4 +97,4 @@ Here is an example of how you can set up a 3-tier architecture in OCI:
    - Deploy your application code to the application servers.
    - Test the end-to-end functionality to ensure that the web tier can communicate with the app tier, and the app tier can communicate with the database tier.
 
-By following these steps, you can implement a robust and scalable 3-tier architecture in Oracle Cloud Infrastructure (OCI). This architecture provides a clear separation of concerns, making it easier to manage and scale each layer independently.
+By following these steps, we can implement a robust and scalable 3-tier architecture in Oracle Cloud Infrastructure (OCI). This architecture provides a clear separation of concerns, making it easier to manage and scale each layer independently.
