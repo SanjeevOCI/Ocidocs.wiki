@@ -1,3 +1,9 @@
+Objective :- Establish One-Way connectivity to Internet from a Private Instance
+
+ 
+![Network Visualizer](https://github.com/user-attachments/assets/a0bb4374-bd2c-4690-8758-8e7dccd883f0)
+
+
 ### 1. Connect to the Application server
 
 Connect to the Application server through the Bastion Server
