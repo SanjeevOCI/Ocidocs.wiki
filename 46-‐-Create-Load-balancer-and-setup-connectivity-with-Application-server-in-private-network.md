@@ -28,11 +28,27 @@ Objective :- Create Load balancer and setup connectivity with Application server
 
 ![46_Load balancer_setup connectivity_App_server_private_nw_9](https://github.com/user-attachments/assets/67c719d7-4aca-4f96-9ce1-b38bd60791b6)
 
-![46_Load balancer_setup connectivity_App_server_private_nw_10](https://github.com/user-attachments/assets/a671c077-8760-441f-a4a3-1ba64aa2238f)
+![46_Load balancer_setup connectivity_App_server_private_nw_10](https://github.com/user-attachments/assets/5b2bad19-8605-433f-b5db-2e9fd43fb7fa)
 
-![46_Load balancer_setup connectivity_App_server_private_nw_11](https://github.com/user-attachments/assets/18adee21-5e34-4f30-b562-2d5c94002c96)
+![46_Load balancer_setup connectivity_App_server_private_nw_11](https://github.com/user-attachments/assets/76b1ea09-12df-4ed4-87b7-e1ae69d23324)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_12](https://github.com/user-attachments/assets/96e814ec-20c9-49dc-8cc6-2b4f935ce330)
 
 
 
-2. 
+1c) Update the Route Table in the web-subnet and add the web-security-list
+
+![46_Load balancer_setup connectivity_App_server_private_nw_13](https://github.com/user-attachments/assets/ad47a8db-b061-46be-8182-5112cbcfa5b9)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_14](https://github.com/user-attachments/assets/88a4e023-e89f-4b24-ae5d-403c6cbeac51)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_15](https://github.com/user-attachments/assets/2b9b0be6-f25d-43c4-9353-89d1f8ba507c)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_16](https://github.com/user-attachments/assets/ffba89a8-7ea5-494c-b135-92f6361dff34)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_17](https://github.com/user-attachments/assets/d6272202-9443-4234-887f-89b274584fd6)
+
+
+
+
 
