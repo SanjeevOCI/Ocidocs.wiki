@@ -1,0 +1,1 @@
+Create Load balancer and setup connectivity with Application server in private network
