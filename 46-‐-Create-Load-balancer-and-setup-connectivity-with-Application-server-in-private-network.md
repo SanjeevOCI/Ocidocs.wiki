@@ -61,6 +61,70 @@ Now we have separate Route Table & security list in the web-subnet
 
 ![46_Load balancer_setup connectivity_App_server_private_nw_21](https://github.com/user-attachments/assets/8b65b405-9244-4f37-9053-511f87b5e5fe)
 
+![46_Load balancer_setup connectivity_App_server_private_nw_22](https://github.com/user-attachments/assets/4b0f67e8-eff3-4d50-81fe-85af979a6c6c)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_23](https://github.com/user-attachments/assets/6be29911-fffe-4dec-be18-771863dce10f)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_24](https://github.com/user-attachments/assets/6976df43-0e04-47a8-8b60-f82be7aa537a)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_25](https://github.com/user-attachments/assets/843c757f-09a6-483f-99f0-ac6fb1f3207e)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_26](https://github.com/user-attachments/assets/d680bbad-e306-437f-931c-d87d842ece2f)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_27](https://github.com/user-attachments/assets/d658250b-b88d-4c26-9557-d99bffedd3ea)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_28](https://github.com/user-attachments/assets/864b0bfa-7a44-44a2-8636-3ca43332922b)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_29](https://github.com/user-attachments/assets/0d8a8c23-c6ad-4d87-bdc1-eee8ac7c65f6)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_30](https://github.com/user-attachments/assets/de462074-0475-437b-b054-c682203bbe25)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_31](https://github.com/user-attachments/assets/6d89fa76-27be-4053-92f5-ee5081463f94)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_32](https://github.com/user-attachments/assets/f989158e-d1a8-4b69-ba5d-9458197f0e35)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_33](https://github.com/user-attachments/assets/91969c73-1906-40eb-9279-cf638870cdbb)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_34](https://github.com/user-attachments/assets/34952909-0dad-4eae-aacd-64da579c7063)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_35](https://github.com/user-attachments/assets/807453cb-2c94-43f6-a7dd-1e536ede9dfd)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_36](https://github.com/user-attachments/assets/701e4047-ff56-4066-a4a3-ca3a02466055)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_37](https://github.com/user-attachments/assets/b46584a9-39ae-477b-b524-075cce3e88a0)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_38](https://github.com/user-attachments/assets/ea8b8b1d-766d-4fc7-8a76-061af680d6a6)
+
+
+
+**Load Balancer is now created**
+
+
+### How Load Balancer works 
+1. Load Balancer has a Public IP. Anything hitting the Load Balancer, it uses its listener to listen to the incoming traffic
+2. Listener is configured to listen from HTTP Protocol (Port 80). If traffic is from Port 80, Listener sends it to the backend set.
+3. Backend set in turn sends the traffic to Backend, which is configured to receive the traffic on port 80
+
+![46_Load balancer_setup connectivity_App_server_private_nw_39](https://github.com/user-attachments/assets/f1868782-b8c9-491f-adb4-ebbbcfa3d351)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_40](https://github.com/user-attachments/assets/dabd422f-f18e-4985-9448-89a6b1a8a48a)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_38](https://github.com/user-attachments/assets/16cffeee-d919-4306-928a-0c6ad8741244)
+
+
+
+3. Navigate to Spoke VCN 
+
+3a) Go to the web-subnet and ensure that Port 80 is allowed in the web-security-list Ingress rules, so that the web-subnet can receive traffic on Port 80.
+
+![46_Load balancer_setup connectivity_App_server_private_nw_41](https://github.com/user-attachments/assets/86c9df49-298a-45c2-9c39-d39cddb943d1)
+
+3b) To allow traffic from the web-subnet to the application subnet, obtain the CIDR of the application subnet(10.0.1.0/24) and allow Port 80 in the web-security-list Egress rules for the application subnet CIDR(10.0.1.0/24).
+
+![46_Load balancer_setup connectivity_App_server_private_nw_42](https://github.com/user-attachments/assets/04c4558a-32e0-44cf-aed9-70ab1570ac80)
+
+
+
 
 
 
