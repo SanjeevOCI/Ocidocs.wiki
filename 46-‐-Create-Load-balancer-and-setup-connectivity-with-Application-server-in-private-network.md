@@ -123,9 +123,13 @@ Now we have separate Route Table & security list in the web-subnet
 
 ![46_Load balancer_setup connectivity_App_server_private_nw_42](https://github.com/user-attachments/assets/04c4558a-32e0-44cf-aed9-70ab1570ac80)
 
+![46_Load balancer_setup connectivity_App_server_private_nw_43](https://github.com/user-attachments/assets/90866a76-ea16-4120-af8e-b6cf88a7fa67)
 
+![46_Load balancer_setup connectivity_App_server_private_nw_44](https://github.com/user-attachments/assets/227eb8cb-40d9-4556-ac1b-f41975b224d5)
 
+![46_Load balancer_setup connectivity_App_server_private_nw_45](https://github.com/user-attachments/assets/1ca083ea-25f4-4762-99a0-1721a6b0d630)
 
+![46_Load balancer_setup connectivity_App_server_private_nw_46](https://github.com/user-attachments/assets/20392f00-1876-4d82-94da-dc144198eb9a)
 
 
 
