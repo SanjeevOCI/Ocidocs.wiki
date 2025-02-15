@@ -1,6 +1,6 @@
 ### Introduction to Infrastructure as Code (IaC) with Terraform
 
-Infrastructure as Code (IaC) is a key DevOps practice that involves managing and provisioning computing infrastructure through machine-readable configuration files, rather than through physical hardware configuration or interactive configuration tools. `Terraform`, developed by HashiCorp, is a popular open-source IaC tool that allows you to define and provision infrastructure using a high-level configuration language.
+Infrastructure as Code (IaC) is a key DevOps practice that involves managing and provisioning computing infrastructure through machine-readable configuration files, rather than through physical hardware configuration or interactive configuration tools. `**Terraform**`, developed by HashiCorp, is a popular open-source IaC tool that allows you to define and provision infrastructure using a high-level configuration language.
 
 ### Key Concepts of Terraform
 
