@@ -1,4 +1,4 @@
-Objective :- Create Load balancer and setup connectivity with Application server in private network
+### Objective :- Create Load balancer and setup connectivity with Application server in private network
 
 ![3_Tier_Architecture](https://github.com/user-attachments/assets/7ed8ab51-177c-49a8-b1b0-820495bf67c8)
 
@@ -36,7 +36,7 @@ Objective :- Create Load balancer and setup connectivity with Application server
 
 
 
-1c) Update the Route Table in the web-subnet and add the web-security-list
+1c) Update the new Route Table & security list in the web-subnet. Then **remove** the existing security list
 
 ![46_Load balancer_setup connectivity_App_server_private_nw_13](https://github.com/user-attachments/assets/ad47a8db-b061-46be-8182-5112cbcfa5b9)
 
@@ -47,6 +47,23 @@ Objective :- Create Load balancer and setup connectivity with Application server
 ![46_Load balancer_setup connectivity_App_server_private_nw_16](https://github.com/user-attachments/assets/ffba89a8-7ea5-494c-b135-92f6361dff34)
 
 ![46_Load balancer_setup connectivity_App_server_private_nw_17](https://github.com/user-attachments/assets/d6272202-9443-4234-887f-89b274584fd6)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_18](https://github.com/user-attachments/assets/39bf1666-de8b-47db-8fdd-e802ab8f2491)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_19](https://github.com/user-attachments/assets/17d8a49c-00c6-4d04-82c9-214ee343d724)
+
+![46_Load balancer_setup connectivity_App_server_private_nw_20](https://github.com/user-attachments/assets/7ef7f0b3-2bbc-4e90-9491-0b4c7cc1c934)
+
+Now we have separate Route Table & security list in the web-subnet
+
+
+2. Create a Load Balancer by navigating to Burger Menu --> Networking --> Load Balancer --> Select "Load Balancer" from the left-side menu for the web-traffic
+
+![46_Load balancer_setup connectivity_App_server_private_nw_21](https://github.com/user-attachments/assets/8b65b405-9244-4f37-9053-511f87b5e5fe)
+
+
+
+
 
 
 
