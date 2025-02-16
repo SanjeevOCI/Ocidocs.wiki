@@ -1,6 +1,7 @@
 ### Objective : Create Topic & Notification in OCI
 
 
+
 1. Click on the burger menu --> Navigate to **Developer Services** --> Click on **Notification**
 
 Note :- Always create a Topic in the **Root compartment**, so that it can be used for services in any compartment
