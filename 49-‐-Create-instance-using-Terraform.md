@@ -51,8 +51,7 @@ to = oci_core_virtual_circuit.test_virtual_circuit
 
 ![Create_App_Instance_Thru_Terraform_18](https://github.com/user-attachments/assets/be805ff3-52d7-47a1-b12a-2c6ecd5535bd)
 
-![Create_App_Instance_Thru_Terraform_19](https://github.com/user-attachments/assets/613d2611-8539-42d5-aeb9-94d0baf5c718)attachments/assets/a03507ee-
-3995-4204-bdb7-27941009c22f)
+![Create_App_Instance_Thru_Terraform_19](https://github.com/user-attachments/assets/a7318719-9b0e-4f20-888a-ec215735f983)
 
 ![Create_App_Instance_Thru_Terraform_20](https://github.com/user-attachments/assets/760d7bfc-1c90-4768-8655-3b3cdcb6a776)
 
@@ -87,4 +86,12 @@ to = oci_core_virtual_circuit.test_virtual_circuit
 ![Create_App_Instance_Thru_Terraform_36](https://github.com/user-attachments/assets/f4323314-adbe-4392-8aab-10d80c69422d)
 
 ![Create_App_Instance_Thru_Terraform_37](https://github.com/user-attachments/assets/949f14bb-6f14-40e6-a2d7-80d04d902b80)
+
+![Create_App_Instance_Thru_Terraform_38](https://github.com/user-attachments/assets/41605f77-7a19-4ddf-aace-7f40c477d929)
+
+![Create_App_Instance_Thru_Terraform_39](https://github.com/user-attachments/assets/799cd040-76ba-4675-bf3e-cf89aaafade3)
+
+![Create_App_Instance_Thru_Terraform_40](https://github.com/user-attachments/assets/bca3491f-76fe-4d11-a856-416532be3394)
+
+![Create_App_Instance_Thru_Terraform_41](https://github.com/user-attachments/assets/109de3d5-1c1e-4219-a725-b27cb672ff28)
 
