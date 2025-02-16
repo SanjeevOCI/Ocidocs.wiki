@@ -31,7 +31,7 @@ Note :- Always create a Topic in the **Root compartment**, so that it can be use
 
 5. Select Protocol as "Email" (Options - Email or SMS) --> Enter a valid email address like Gmail --> Click "Create"
 
-![Create_Topic_Notification_6](https://github.com/user-attachments/assets/ff1635cc-eb0c-4cbe-bba7-1bdefb163c94)
+![Create_Topic_Notification_6](https://github.com/user-attachments/assets/81bfb4ec-6ec3-466a-930e-b821c787f3d7)
 
 
 6. The subscription has been created. However, it needs to be confirmed
@@ -43,7 +43,7 @@ Note :- Always create a Topic in the **Root compartment**, so that it can be use
 
 ![Create_Topic_Notification_8](https://github.com/user-attachments/assets/fae69529-656e-4434-b592-f5d11a3a6885)
 
-![Create_Topic_Notification_9](https://github.com/user-attachments/assets/d8d11078-5f68-47dc-84a7-062e60c99324)
+![Create_Topic_Notification_9](https://github.com/user-attachments/assets/fd9316ce-3548-434b-976a-b5a6fc450166)
 
 
 8. The subscription has been created
