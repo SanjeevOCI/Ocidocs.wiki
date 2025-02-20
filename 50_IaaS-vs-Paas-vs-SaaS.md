@@ -1,4 +1,4 @@
-### IaaS vs PaaS vs SaaS
+### Objective :- Understand the differences between IaaS, PaaS and SaaS
 
 Infrastructure as a Service (IaaS), Platform as a Service (PaaS), and Software as a Service (SaaS) are three main categories of cloud computing services. Each provides different levels of control, flexibility, and management.
 
