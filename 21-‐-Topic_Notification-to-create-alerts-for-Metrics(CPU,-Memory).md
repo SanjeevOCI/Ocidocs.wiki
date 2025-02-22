@@ -1,4 +1,4 @@
-## Alarm to check if CPU utilization exceeds 70%
+## Objective - Create alert to check if CPU utilization exceeds 70%
 
 ![Alarm_CPU_Memory_1](https://github.com/user-attachments/assets/f81ce62d-487a-464a-ba30-f845b5f6b971)
 
