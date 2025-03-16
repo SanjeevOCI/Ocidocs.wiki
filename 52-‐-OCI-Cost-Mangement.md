@@ -21,6 +21,13 @@
 
 ![52_OCI_Billing_Cost_Management_11](https://github.com/user-attachments/assets/381b28a1-6a2c-4aaa-928e-e1da684b96cc)
 
+![52_OCI_Billing_Cost_Management_12](https://github.com/user-attachments/assets/eccaf1bd-0e05-4f33-9388-63fac7c55fa0)
+
+![52_OCI_Billing_Cost_Management_13](https://github.com/user-attachments/assets/79ff90a2-4ced-423d-af1f-f53e4364f381)
+
+![52_OCI_Billing_Cost_Management_14](https://github.com/user-attachments/assets/bd763eb6-f4bc-410f-a1a6-fee6f3e9ff76)
+
+
 
 
 
