@@ -1,5 +1,5 @@
 
-1. Go to the link --> https://docs.oracle.com/en-us/iaas/tools/terraform-provider-oci/6.31.0/docs/r/identity_compartment.html & search for "oci_core_vcn" to get the VCN creation template
+### **1. Go to the link --> https://docs.oracle.com/en-us/iaas/tools/terraform-provider-oci/6.31.0/docs/r/identity_compartment.html & search for "oci_core_vcn" to get the VCN creation template**
 
 
 ![55_Terraform_OCI VCN_Internet Gateway_1](https://github.com/user-attachments/assets/81e59bc1-a135-457b-a62f-e79e4df28e91)
