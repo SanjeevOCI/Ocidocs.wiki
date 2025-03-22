@@ -9,36 +9,6 @@
 
 2. Navigate to Code Editor
 
-SanjeevOCI: steps to create a VCN in OCI through code editor
-
-GitHub Copilot: To create a Virtual Cloud Network (VCN) in Oracle Cloud Infrastructure (OCI) using a code editor, you can use **Terraform**. Below are the steps to achieve this:
-
----
-
-### **1. Install Prerequisites**
-- **Terraform**: Download and install Terraform from [Terraform's official website](https://www.terraform.io/downloads).
-- **OCI CLI**: Install the OCI CLI for authentication and configuration.
-- **OCI Provider**: Terraform uses the OCI provider to interact with OCI resources.
-
----
-
-### **2. Configure OCI Authentication**
-Set up your OCI credentials:
-1. Generate an API key in the OCI Console.
-2. Configure the `~/.oci/config` file with your tenancy, user, region, and API key details.
-
-Example `~/.oci/config`:
-```
-[DEFAULT]
-user=ocid1.user.oc1..exampleuniqueID
-fingerprint=20:3b:97:13:55:1c:example:fingerprint
-key_file=/path/to/oci_api_key.pem
-tenancy=ocid1.tenancy.oc1..exampleuniqueID
-region=us-ashburn-1
-```
-
----
-
 ### **3. Write Terraform Code to Create a VCN**
 Create a new directory for your Terraform project and add the following files:
 
