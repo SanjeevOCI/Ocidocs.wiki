@@ -7,7 +7,10 @@
 ![55_Terraform_OCI VCN_Internet Gateway_2](https://github.com/user-attachments/assets/940f3402-5bf5-47b8-8bb8-6443306b1414)
 
 
-2. Navigate to Code Editor
+### **2. Navigate to Code Editor**
+
+![55_Terraform_OCI VCN_Internet Gateway_3](https://github.com/user-attachments/assets/871fe1a1-b1d0-4296-a0cf-297ed07b0827)
+
 
 ### **3. Write Terraform Code to Create a VCN**
 Create a new directory for your Terraform project and add the following files:
