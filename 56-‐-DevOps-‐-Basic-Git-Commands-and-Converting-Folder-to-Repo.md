@@ -122,13 +122,48 @@ User sanjeev.sanjan@gmail.com@sanjeevthakur76
 IdentityFile <PathToYourSSHPrivateKey>
 ```
 
+```
+mkdir .ssh
+```
 ![56_Devops_28](https://github.com/user-attachments/assets/fb8465ae-fd51-482e-83e4-e16edac7b8e1)
 
+```
+vi config
+```
 ![56_Devops_29](https://github.com/user-attachments/assets/fb736164-bae3-4c04-8343-e0170eef6c04)
 
 ![56_Devops_30](https://github.com/user-attachments/assets/a50310c9-f65c-48ff-987d-cc1984bf9cbd)
 
+
+```
+cat config
+```
 ![56_Devops_31](https://github.com/user-attachments/assets/b7a6add9-920e-4601-a6f1-df077d1bd0ce)
+
+Go to .ssh folder and create Private & Public Key
+
+```
+cd .ssh
+```
+```
+ssh-keygen -t rsa -f $HOME/Test_Folder/.ssh/id-rsa -C 'sanjeev.sanjan@gmail.com'
+```
+```
+![56_Devops_32](https://github.com/user-attachments/assets/ae4fad16-8154-4c6c-b347-a705ce13c8ee)
+
+
+```
+ssh-keygen -f ~/Test_Folder/.ssh/id-rsa.pub -e -m pkcs8
+```
+
+Copy the public key using ALT-CTRL
+
+![56_Devops_33](https://github.com/user-attachments/assets/53674c48-bb19-44c2-9e68-e80fd6f9b242)
+
+![56_Devops_34](https://github.com/user-attachments/assets/55f8f5bf-a864-425f-a100-3d55d5baa0da)
+
+![56_Devops_35](https://github.com/user-attachments/assets/6df07a9c-6d22-4453-9254-2474e383da4e)
+
 
 
 
