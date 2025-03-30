@@ -190,3 +190,13 @@ Go to the Devops Project --> Code Repository
 ![56_Devops_45](https://github.com/user-attachments/assets/63f7828d-3d76-4c34-81c9-e6956933d2fd)
 
 The above config file will use the id_rsa file to connect to the Remote repository
+
+![56_Devops_46](https://github.com/user-attachments/assets/f18ed779-3de3-4ad4-9ff3-5be17884f5ee)
+
+![56_Devops_47](https://github.com/user-attachments/assets/65098205-78c0-49cd-8565-a362a2d3a819)
+
+![56_Devops_48](https://github.com/user-attachments/assets/0dddc7b8-f175-41d6-8332-4b6c2ae026b8)
+
+![56_Devops_49](https://github.com/user-attachments/assets/51135f50-f2b0-4db7-8e6f-1ed3639759ea)
+
+![56_Devops_50](https://github.com/user-attachments/assets/3ca6a089-116d-4f78-aa07-14884981e57c)
