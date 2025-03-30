@@ -96,7 +96,7 @@ git log --graph --oneline --all
 ![56_Devops_15](https://github.com/user-attachments/assets/cfaa2826-c6b2-4d40-954c-8bbb18e23897)
 
 
-### Creating a Remote Devops Repository in Oracle Cloud
+### Creating a Remote Repository in Oracle Cloud and connect with local
 
 ![56_Devops_20](https://github.com/user-attachments/assets/80380a52-9c2d-46f9-a66e-96c1b847427a)
 
@@ -106,7 +106,29 @@ git log --graph --oneline --all
 
 ![56_Devops_23](https://github.com/user-attachments/assets/3b02abce-c13d-4094-9cda-0fc4f209a823)
 
+![56_Devops_24](https://github.com/user-attachments/assets/d6d509a3-3627-489d-8c11-9c5509decbcf)
 
+![56_Devops_25](https://github.com/user-attachments/assets/f0835127-70fb-40a7-8e7e-788f46d95273)
+
+![56_Devops_26](https://github.com/user-attachments/assets/6665b759-6afc-43e6-b4cf-c13ac5aedb37)
+
+![56_Devops_27](https://github.com/user-attachments/assets/5bd47507-b145-407b-9899-aded7e9a2542)
+
+Copy the format for the host entry and create a config file in local
+
+```
+Host devops.scmservice.*.oci.oraclecloud.com
+User sanjeev.sanjan@gmail.com@sanjeevthakur76
+IdentityFile <PathToYourSSHPrivateKey>
+```
+
+![56_Devops_28](https://github.com/user-attachments/assets/fb8465ae-fd51-482e-83e4-e16edac7b8e1)
+
+![56_Devops_29](https://github.com/user-attachments/assets/fb736164-bae3-4c04-8343-e0170eef6c04)
+
+![56_Devops_30](https://github.com/user-attachments/assets/a50310c9-f65c-48ff-987d-cc1984bf9cbd)
+
+![56_Devops_31](https://github.com/user-attachments/assets/b7a6add9-920e-4601-a6f1-df077d1bd0ce)
 
 
 
