@@ -169,8 +169,6 @@ ssh-keygen -f ~/Test_Folder/.ssh/id-rsa.pub -e -m pkcs8
 
 Go to the Devops Project --> Code Repository
 
-This config file will use the id_rsa file to connect to the Remote repository
-
 ![56_Devops_36](https://github.com/user-attachments/assets/8e0e0c68-825d-40fd-9f87-7cbed524e3c8)
 
 ![56_Devops_37](https://github.com/user-attachments/assets/97ffbfb3-e2c1-497f-8c6b-a925dedbde2c)
@@ -191,3 +189,4 @@ This config file will use the id_rsa file to connect to the Remote repository
 
 ![56_Devops_45](https://github.com/user-attachments/assets/63f7828d-3d76-4c34-81c9-e6956933d2fd)
 
+The above config file will use the id_rsa file to connect to the Remote repository
