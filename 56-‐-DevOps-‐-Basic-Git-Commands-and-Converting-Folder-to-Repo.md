@@ -3,6 +3,7 @@
 ![56_Devops_2](https://github.com/user-attachments/assets/9f6ae19b-9413-4cef-8928-0e712b513738)
 
 `git --version`
+
 `git init`
 
 
