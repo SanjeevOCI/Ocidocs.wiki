@@ -148,7 +148,7 @@ cd .ssh
 ```
 ssh-keygen -t rsa -f $HOME/Test_Folder/.ssh/id-rsa -C 'sanjeev.sanjan@gmail.com'
 ```
-```
+
 ![56_Devops_32](https://github.com/user-attachments/assets/ae4fad16-8154-4c6c-b347-a705ce13c8ee)
 
 
@@ -156,7 +156,7 @@ ssh-keygen -t rsa -f $HOME/Test_Folder/.ssh/id-rsa -C 'sanjeev.sanjan@gmail.com'
 ssh-keygen -f ~/Test_Folder/.ssh/id-rsa.pub -e -m pkcs8
 ```
 
-Copy the public key using ALT-CTRL
+**Copy the public key using ALT-CTRL and use it to generate the API key as shown below**
 
 ![56_Devops_33](https://github.com/user-attachments/assets/53674c48-bb19-44c2-9e68-e80fd6f9b242)
 
@@ -165,5 +165,29 @@ Copy the public key using ALT-CTRL
 ![56_Devops_35](https://github.com/user-attachments/assets/6df07a9c-6d22-4453-9254-2474e383da4e)
 
 
+**Now, we can use the above generated API Key to access the Remote Repository in Oracle Cloud from the local folder.**
 
+Go to the Devops Project --> Code Repository
+
+This config file will use the id_rsa file to connect to the Remote repository
+
+![56_Devops_36](https://github.com/user-attachments/assets/8e0e0c68-825d-40fd-9f87-7cbed524e3c8)
+
+![56_Devops_37](https://github.com/user-attachments/assets/97ffbfb3-e2c1-497f-8c6b-a925dedbde2c)
+
+![56_Devops_38](https://github.com/user-attachments/assets/070d42e3-e59f-400e-9280-1f4492234569)
+
+![56_Devops_39](https://github.com/user-attachments/assets/9f491144-352b-44d7-a7f3-3b853a8e0b5a)
+
+![56_Devops_40](https://github.com/user-attachments/assets/08ac710c-1d6d-4487-8b6c-8292f5557a9e)
+
+![56_Devops_41](https://github.com/user-attachments/assets/8a83ede3-ba50-4ea9-b1ba-8252c0b85a5c)
+
+![56_Devops_42](https://github.com/user-attachments/assets/36c13427-a089-4ef1-90f0-490ffa5a536a)
+
+![56_Devops_43](https://github.com/user-attachments/assets/08ea88d5-5762-498b-9b3c-e3f5e4a0112e)
+
+![56_Devops_44](https://github.com/user-attachments/assets/8530eb18-67d2-4de9-8e56-cff1e71fe64e)
+
+![56_Devops_45](https://github.com/user-attachments/assets/63f7828d-3d76-4c34-81c9-e6956933d2fd)
 
