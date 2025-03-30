@@ -95,3 +95,18 @@ git log --graph --oneline --all
 ```
 ![56_Devops_15](https://github.com/user-attachments/assets/cfaa2826-c6b2-4d40-954c-8bbb18e23897)
 
+
+### Creating a Remote Devops Repository in Oracle Cloud
+
+![56_Devops_20](https://github.com/user-attachments/assets/80380a52-9c2d-46f9-a66e-96c1b847427a)
+
+![56_Devops_21](https://github.com/user-attachments/assets/90b24860-5556-4035-9b84-5a11d39658f8)
+
+![56_Devops_22](https://github.com/user-attachments/assets/c6c4bbac-c1c6-4fdb-ad79-4cdc81e68764)
+
+![56_Devops_23](https://github.com/user-attachments/assets/3b02abce-c13d-4094-9cda-0fc4f209a823)
+
+
+
+
+
