@@ -19,11 +19,11 @@
 
 ![54_OCI_Tags_10](https://github.com/user-attachments/assets/41b64063-b720-4603-935b-e06040f9d8da)
 
-### Note :- When creating tags, always go with list of values as much as you can. For Static Values, use underscore between words
-
 ![54_OCI_Tags_11](https://github.com/user-attachments/assets/f21a3589-f26c-4e41-9f85-d7ddd419e51e)
 
 ![54_OCI_Tags_12](https://github.com/user-attachments/assets/57ffcbd7-fb2b-4261-b6de-8e51d2866a73)
+
+### Note :- When creating tags, always go with list of values as much as you can. For Static Values, use underscore between words
 
 ![54_OCI_Tags_13](https://github.com/user-attachments/assets/af4eeacd-35de-43e0-bb77-322591f15f84)
 
@@ -31,6 +31,9 @@
 
 ![54_OCI_Tags_15](https://github.com/user-attachments/assets/bddf3488-2d12-4a50-b3ae-fad05e9481c2)
 
+![54_OCI_Tags_16](https://github.com/user-attachments/assets/25e9da6f-8426-4aea-920b-422cc221c7bd)
+
+![54_OCI_Tags_17](https://github.com/user-attachments/assets/094eb9b4-e291-498c-b435-39f0fd5fc70e)
 
 
 
