@@ -126,3 +126,19 @@ VPN/FastConnect Between VCNs | Optional | Optional | IPSec VPN / FastConnect
 </div></div><!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment--><h3 data-start="2281" data-end="2301" class="">Summary Table</h3>
+<div class="pointer-events-none relative left-[50%] flex w-[100cqw] translate-x-[-50%] justify-center *:pointer-events-auto"><div class="tableContainer horzScrollShadows">
+Scenario | Same Region? | Same Tenancy? | Service Used
+-- | -- | -- | --
+Local Peering | Yes | Yes | Local Peering Gateway (LPG)
+Remote Peering | No | Yes | DRG + Remote Peering
+Cross-Tenancy Peering | Yes/No | No | LPG or DRG + IAM Policies
+Hub-and-Spoke (Transit Routing) | Yes/No | Yes/No | DRG + Attachments
+VPN/FastConnect Between VCNs | Optional | Optional | IPSec VPN / FastConnect
+
+</div></div><!--EndFragment-->
+</body>
+</html>
