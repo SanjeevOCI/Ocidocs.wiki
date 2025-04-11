@@ -1,103 +1,86 @@
+To connect an application server in **VCN-1** to a database in **VCN-2**, both in the same region, you need to configure **Local Peering Gateway (LPG)**, **Route Tables**, and **Security Lists**. Below are the step-by-step instructions:
 
-Here's a step-by-step guide to connect an App Server in VCN-A to a Database in VCN-B using Local Peering Gateway (LPG) in Oracle Cloud Infrastructure (OCI).
+---
 
-🧭 Assumptions:
-Both VCNs are in the same OCI region.
+### **Step 1: Create Local Peering Gateways (LPGs)**
+1. **In VCN-1:**
+   - Go to the OCI Console.
+   - Navigate to **Networking > Local Peering Gateways**.
+   - Click **Create Local Peering Gateway**.
+   - Provide a name (e.g., `LPG-VCN1`) and associate it with **VCN-1**.
 
-You have proper permissions to create and modify networking components.
+2. **In VCN-2:**
+   - Repeat the same steps to create another LPG (e.g., `LPG-VCN2`) and associate it with **VCN-2**.
 
-VCN-A contains the App Server.
+---
 
-VCN-B contains the Database.
+### **Step 2: Establish Peering Between LPGs**
+1. Go to the **LPG-VCN1** in the OCI Console.
+2. Click **Establish Peering**.
+3. Select **LPG-VCN2** as the peer gateway.
+4. Confirm the peering connection.
 
-🔹 Step 1: Create Local Peering Gateways (LPGs)
-In VCN-A:
+---
 
-Go to Networking > VCN-A > Local Peering Gateways.
+### **Step 3: Update Route Tables**
+1. **In VCN-1:**
+   - Go to **Networking > Route Tables**.
+   - Select the route table associated with the subnet where the app server resides.
+   - Add a new route rule:
+     - **Destination CIDR**: CIDR block of **VCN-2** (e.g., `10.1.0.0/16`).
+     - **Target Type**: Local Peering Gateway.
+     - **Target**: `LPG-VCN1`.
 
-Click Create Local Peering Gateway.
+2. **In VCN-2:**
+   - Go to **Networking > Route Tables**.
+   - Select the route table associated with the subnet where the database resides.
+   - Add a new route rule:
+     - **Destination CIDR**: CIDR block of **VCN-1** (e.g., `10.0.0.0/16`).
+     - **Target Type**: Local Peering Gateway.
+     - **Target**: `LPG-VCN2`.
 
-Name: LPG-VCN-A.
+---
 
-In VCN-B:
+### **Step 4: Update Security Lists**
+1. **In VCN-1 (App Server Subnet):**
+   - Go to **Networking > Security Lists**.
+   - Select the security list associated with the app server's subnet.
+   - Add an **Ingress Rule**:
+     - **Source CIDR**: CIDR block of **VCN-2** (e.g., `10.1.0.0/16`).
+     - **Protocol**: TCP.
+     - **Port Range**: The port used by the database (e.g., `1521` for Oracle DB).
+   - Add an **Egress Rule**:
+     - **Destination CIDR**: CIDR block of **VCN-2** (e.g., `10.1.0.0/16`).
+     - **Protocol**: TCP.
+     - **Port Range**: The port used by the database.
 
-Go to Networking > VCN-B > Local Peering Gateways.
+2. **In VCN-2 (Database Subnet):**
+   - Go to **Networking > Security Lists**.
+   - Select the security list associated with the database's subnet.
+   - Add an **Ingress Rule**:
+     - **Source CIDR**: CIDR block of **VCN-1** (e.g., `10.0.0.0/16`).
+     - **Protocol**: TCP.
+     - **Port Range**: The port used by the database (e.g., `1521`).
+   - Add an **Egress Rule**:
+     - **Destination CIDR**: CIDR block of **VCN-1** (e.g., `10.0.0.0/16`).
+     - **Protocol**: TCP.
+     - **Port Range**: The port used by the database.
 
-Create another LPG named LPG-VCN-B.
+---
 
-🔹 Step 2: Establish Peering between LPGs
-Go to LPG-VCN-A, click Establish Peering.
+### **Step 5: Test the Connection**
+1. SSH into the app server in **VCN-1**.
+2. Use a database client (e.g., `sqlplus` or `telnet`) to connect to the database in **VCN-2** using its private IP and port.
+   ```bash
+   telnet <db-private-ip> 1521
+   ```
+3. If the connection is successful, the setup is complete.
 
-Select:
+---
 
-Peering Type: Local Peering
+### **Summary of Configuration**
+- **LPGs**: Created and peered between VCN-1 and VCN-2.
+- **Route Tables**: Updated to route traffic between VCNs via LPGs.
+- **Security Lists**: Configured to allow traffic between the app server and database.
 
-Target LPG: LPG-VCN-B
-
-Accept the peering request from LPG-VCN-B.
-
-✅ Now, both VCNs are peered via LPGs.
-
-🔹 Step 3: Update Route Tables
-You must update the route tables in both VCNs to route traffic via LPGs.
-
-In VCN-A (for App Server Subnet):
-Go to VCN-A > Route Tables.
-
-Choose the route table associated with App Server subnet.
-
-Add Route Rule:
-
-Destination CIDR: CIDR block of VCN-B
-
-Target Type: Local Peering Gateway
-
-Target: LPG-VCN-A
-
-In VCN-B (for DB Subnet):
-Go to VCN-B > Route Tables.
-
-Choose the route table associated with DB subnet.
-
-Add Route Rule:
-
-Destination CIDR: CIDR block of VCN-A
-
-Target Type: Local Peering Gateway
-
-Target: LPG-VCN-B
-
-🔹 Step 4: Update Security Lists or NSGs
-Ensure both VCNs allow traffic from each other’s CIDR blocks.
-
-In VCN-B (Database Subnet Security List):
-Ingress Rule:
-
-Source CIDR: VCN-A CIDR
-
-Protocol: TCP
-
-Port Range: e.g., 1521 (for Oracle DB)
-
-In VCN-A (App Server Subnet Security List):
-Egress Rule:
-
-Destination CIDR: VCN-B CIDR
-
-Protocol: TCP
-
-Port Range: Same as DB
-
-✅ If you're using NSGs instead of security lists, update NSG rules accordingly.
-
-🔹 Step 5: Test the Connection
-From the App Server in VCN-A, try to:
-
-bash
-Copy
-Edit
-telnet <DB-IP> <Port>
-# OR
-nc -zv <DB-IP> <Port>
-If everything is configured correctly, the connection should succeed.
-
+This setup ensures secure and private communication between the app server and the database across VCNs.
