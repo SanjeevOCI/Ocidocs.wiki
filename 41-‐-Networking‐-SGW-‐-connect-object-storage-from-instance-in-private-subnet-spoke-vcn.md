@@ -1,4 +1,4 @@
-
+### Steps to connect object storage from instance in private subnet spoke vcn
 
 
 ![New_Server_1](https://github.com/user-attachments/assets/6a514453-eec3-4941-ab2e-6b78a86cc600)
