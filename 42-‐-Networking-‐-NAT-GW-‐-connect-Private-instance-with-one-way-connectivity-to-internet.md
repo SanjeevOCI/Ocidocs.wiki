@@ -1,4 +1,4 @@
-Objective :- Establish One-Way connectivity to Internet from the Private Instance
+## Objective :- Establish One-Way connectivity to Internet from the Private Instance
 
 1. Login to a Private instance in Spoke VCN, via the Bastion-server
 2. Use NAT Gateway to allow private subnet instances to access the internet while preventing inbound internet traffic from reaching them.
