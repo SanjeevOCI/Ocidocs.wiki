@@ -1,5 +1,3 @@
-# Lab 46 — Create Load Balancer and Setup Connectivity with Application Server in Private Network
-
 ## Objective
 Create an **OCI Load Balancer** that fronts **application servers in a private subnet**, following best practices for **subnet design, routing, gateways, NSGs**, and **health checks**. Validate end-to-end connectivity from the internet (or private network) to the app servers.
 
