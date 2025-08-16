@@ -21,7 +21,7 @@ Use your SSH private key from your local machine:
 
 ```bash
 ssh -i ~/.ssh/your_key opc@<bastion_public_ip>
-
+```
 
 ![Install application in Bastion server and validate the connectivity_2](https://github.com/user-attachments/assets/6db9ed28-5a02-45bd-bb11-2bfe081386ef)
 
