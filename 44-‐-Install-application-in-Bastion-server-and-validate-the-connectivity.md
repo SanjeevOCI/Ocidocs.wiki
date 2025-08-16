@@ -16,32 +16,10 @@ This lab demonstrates how to:
 
 ---
 
-## Step 1 — Connect to Bastion Host
-Use your SSH private key from your local machine:
-
-```bash
-ssh -i ~/.ssh/your_key opc@<bastion_public_ip>
-```
-
 ![Install application in Bastion server and validate the connectivity_2](https://github.com/user-attachments/assets/6db9ed28-5a02-45bd-bb11-2bfe081386ef)
-
-Step 2 — Install Required Packages on Bastion
-
-Once connected, install basic troubleshooting tools:
-```
-sudo dnf -y update
-sudo dnf -y install curl wget unzip tar git traceroute nc bind-utils tcpdump
-```
 
 ![Install application in Bastion server and validate the connectivity_3](https://github.com/user-attachments/assets/f28be008-e7d0-4ebf-b9ef-2c4c43fd9e66)
 
-Step 3 — Access the Private VM
-
-From the bastion host, SSH into the private app VM using its private IP:
-
-```
-ssh -i ~/.ssh/your_key opc@<private_vm_ip>
-```
 ![Install application in Bastion server and validate the connectivity_4](https://github.com/user-attachments/assets/b6391246-f1ea-465e-a46e-57eef0ce9d39)
 
 ![Install application in Bastion server and validate the connectivity_5](https://github.com/user-attachments/assets/cdda77f4-0ae4-4203-b04d-da5f3a4798e1)
