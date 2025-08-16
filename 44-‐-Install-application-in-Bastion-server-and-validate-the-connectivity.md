@@ -1,6 +1,45 @@
+## Objective
+This lab demonstrates how to:
+- Install utilities on a **bastion host** in a public subnet.  
+- Deploy a simple application in a **private subnet VM**.  
+- Validate connectivity through the bastion host (SSH, curl, tunnels).  
+- Apply OCI best practices for security and routing.
+
+---
+
+## Reference Architecture
+- **Bastion Host** in a **public subnet** with a public IP, used as a jump server.
+- **Application VM** in a **private subnet**, no public IP.
+- Connectivity allowed only via **bastion → private VM**.
+- Outbound internet for private VM (package updates) via **NAT Gateway**.
+- Optional **Service Gateway** for private PaaS access (e.g., Object Storage).
+
+---
+
+## Step 1 — Connect to Bastion Host
+Use your SSH private key from your local machine:
+
+```bash
+ssh -i ~/.ssh/your_key opc@<bastion_public_ip>
+
+
 ![Install application in Bastion server and validate the connectivity_2](https://github.com/user-attachments/assets/6db9ed28-5a02-45bd-bb11-2bfe081386ef)
 
+Step 2 — Install Required Packages on Bastion
+
+Once connected, install basic troubleshooting tools:
+
+sudo dnf -y update
+sudo dnf -y install curl wget unzip tar git traceroute nc bind-utils tcpdump
+
+
 ![Install application in Bastion server and validate the connectivity_3](https://github.com/user-attachments/assets/f28be008-e7d0-4ebf-b9ef-2c4c43fd9e66)
+
+Step 3 — Access the Private VM
+
+From the bastion host, SSH into the private app VM using its private IP:
+
+ssh -i ~/.ssh/your_key opc@<private_vm_ip>
 
 ![Install application in Bastion server and validate the connectivity_4](https://github.com/user-attachments/assets/b6391246-f1ea-465e-a46e-57eef0ce9d39)
 
@@ -21,6 +60,7 @@
 ![Install application in Bastion server and validate the connectivity_12](https://github.com/user-attachments/assets/612a7bc9-4b4c-4dc1-982f-eb6502706477)
 
 ![Install application in Bastion server and validate the connectivity_13](https://github.com/user-attachments/assets/f0c8ab3e-9e48-43be-b11e-6005f9c48ed4)
+
 
 ![Install application in Bastion server and validate the connectivity_14](https://github.com/user-attachments/assets/ceace9d1-68fa-462a-8603-7f2b5eb9bf5f)
 
