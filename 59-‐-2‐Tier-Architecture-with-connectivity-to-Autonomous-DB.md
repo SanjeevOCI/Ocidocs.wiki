@@ -45,13 +45,9 @@
 
 <img width="356" height="176" alt="open web form_2_1" src="https://github.com/user-attachments/assets/70279d21-368e-4aae-92af-91a60791e841" />
 
-<img width="302" height="182" alt="open web form_submit_data_1" src="https://github.com/user-attachments/assets/9736b29b-5c03-4b11-ade4-9329ab6d372e" />
+<img width="302" height="183" alt="open web form_submit_data_1_1" src="https://github.com/user-attachments/assets/a19cd9cc-92b9-4716-a231-e9c51d94eb42" />
 
-
-<img width="320" height="212" alt="open web form_submit_data_2" src="https://github.com/user-attachments/assets/daf4de6f-6942-4aba-9d6a-bb19da08c680" />
-
-
-<img width="320" height="226" alt="View_data_1" src="https://github.com/user-attachments/assets/f95b84e0-cefc-4aa4-ab5f-77445ed1d0aa" />
+<img width="320" height="232" alt="View_data_1_1" src="https://github.com/user-attachments/assets/0537e280-122b-4c3f-8101-fbd8fdbf9711" />
 
 
 <img width="316" height="208" alt="View_data_2" src="https://github.com/user-attachments/assets/8e916f71-3196-4665-86a6-c5cdf8e1d72c" />
