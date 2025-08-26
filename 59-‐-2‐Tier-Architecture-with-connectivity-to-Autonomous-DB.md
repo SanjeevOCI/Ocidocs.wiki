@@ -39,11 +39,11 @@
 <img width="709" height="321" alt="open web form" src="https://github.com/user-attachments/assets/fbf1207d-bf49-432a-af6d-c9bd895ee5cf" />
 
 
-<img width="281" height="187" alt="open web form_1" src="https://github.com/user-attachments/assets/268e9541-ebd6-4d3b-bd4e-d552d70a4b70" />
+**The form opens with default IP - 127.0.0.1. Change it to the Instance Public IP - 193.122.141.53**
 
+<img width="279" height="185" alt="open web form_1_1" src="https://github.com/user-attachments/assets/6b821c18-c5e7-451d-b79f-13c1a3ad19d2" />
 
-<img width="359" height="177" alt="open web form_2" src="https://github.com/user-attachments/assets/5938e9a7-e031-47e1-a3c9-486a52943e68" />
-
+<img width="356" height="176" alt="open web form_2_1" src="https://github.com/user-attachments/assets/70279d21-368e-4aae-92af-91a60791e841" />
 
 <img width="302" height="182" alt="open web form_submit_data_1" src="https://github.com/user-attachments/assets/9736b29b-5c03-4b11-ade4-9329ab6d372e" />
 
