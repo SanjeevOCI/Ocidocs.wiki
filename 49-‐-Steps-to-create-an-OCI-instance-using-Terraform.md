@@ -1,4 +1,4 @@
-## Create instance using Terraform 
+## Create OCI instance using Terraform 
 
 
 1. Select the Compute Instance to be used to create a new instance using Terraform 
