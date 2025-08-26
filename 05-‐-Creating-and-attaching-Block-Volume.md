@@ -1,4 +1,4 @@
-# Steps to create a Block Volume & attach to a Compute Instance
+# Steps to create a Block Volume & attach to a OCI Compute Instance
 
 ## 1. Creating a Block Volume
 
