@@ -66,17 +66,19 @@
 <img width="446" height="317" alt="python script run final" src="https://github.com/user-attachments/assets/8eaba14f-bf87-4e7a-a192-83ba6782757e" />
 
 <br>
-
+**Allow DB access from App Subnet by creating an Ingress rule allowing App Subnet CIDR traffic on Port 1522**
 <img width="862" height="347" alt="IMPORTANT rule to connect to autonomous DB" src="https://github.com/user-attachments/assets/42e36055-edde-4d42-8071-c18fdd18ae63" />
 
 <br>
 
+**Run App.py script to insert data in the DB**
+<br>
 <img width="709" height="321" alt="open web form" src="https://github.com/user-attachments/assets/fbf1207d-bf49-432a-af6d-c9bd895ee5cf" />
 
 <br>
 
 **The form opens with default IP - 127.0.0.1. Change it to the Instance Public IP - 193.122.141.53**
-
+<br>
 <img width="279" height="185" alt="open web form_1_1" src="https://github.com/user-attachments/assets/6b821c18-c5e7-451d-b79f-13c1a3ad19d2" />
 
 <br>
