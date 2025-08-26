@@ -66,12 +66,13 @@
 <img width="446" height="317" alt="python script run final" src="https://github.com/user-attachments/assets/8eaba14f-bf87-4e7a-a192-83ba6782757e" />
 
 <br>
-**Allow DB access from App Subnet by creating an Ingress rule allowing App Subnet CIDR traffic on Port 1522**
+
+### Allow DB access from App Subnet by creating an Ingress rule allowing App Subnet CIDR traffic on Port 1522
+<br>
 <img width="862" height="347" alt="IMPORTANT rule to connect to autonomous DB" src="https://github.com/user-attachments/assets/42e36055-edde-4d42-8071-c18fdd18ae63" />
 
 <br>
-
-**Run App.py script to insert data in the DB**
+### Run App.py script to insert data in the DB
 <br>
 <img width="709" height="321" alt="open web form" src="https://github.com/user-attachments/assets/fbf1207d-bf49-432a-af6d-c9bd895ee5cf" />
 
