@@ -38,21 +38,25 @@
 
 <img width="709" height="321" alt="open web form" src="https://github.com/user-attachments/assets/fbf1207d-bf49-432a-af6d-c9bd895ee5cf" />
 
+
 <img width="281" height="187" alt="open web form_1" src="https://github.com/user-attachments/assets/268e9541-ebd6-4d3b-bd4e-d552d70a4b70" />
+
 
 <img width="359" height="177" alt="open web form_2" src="https://github.com/user-attachments/assets/5938e9a7-e031-47e1-a3c9-486a52943e68" />
 
+
 <img width="302" height="182" alt="open web form_submit_data_1" src="https://github.com/user-attachments/assets/9736b29b-5c03-4b11-ade4-9329ab6d372e" />
+
 
 <img width="320" height="212" alt="open web form_submit_data_2" src="https://github.com/user-attachments/assets/daf4de6f-6942-4aba-9d6a-bb19da08c680" />
 
+
 <img width="320" height="226" alt="View_data_1" src="https://github.com/user-attachments/assets/f95b84e0-cefc-4aa4-ab5f-77445ed1d0aa" />
+
 
 <img width="316" height="208" alt="View_data_2" src="https://github.com/user-attachments/assets/8e916f71-3196-4665-86a6-c5cdf8e1d72c" />
 
-<img width="862" height="347" alt="IMPORTANT rule to connect to autonomous DB" src="https://github.com/user-attachments/assets/f79c4aec-228b-43f6-ac8e-e45716488e02" />
 
-<img width="446" height="317" alt="python script run final" src="https://github.com/user-attachments/assets/fcd655e2-72b9-426e-8508-043ec07d78fe" />
 
 
 
