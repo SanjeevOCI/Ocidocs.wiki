@@ -50,7 +50,7 @@
 
 <img width="316" height="208" alt="View_data_2" src="https://github.com/user-attachments/assets/8e916f71-3196-4665-86a6-c5cdf8e1d72c" />
 
-<img width="858" height="369" alt="Rules used" src="https://github.com/user-attachments/assets/7f5bc2cd-c876-4e7f-82c9-a95a506fa65a" />
+<img width="862" height="347" alt="IMPORTANT rule to connect to autonomous DB" src="https://github.com/user-attachments/assets/f79c4aec-228b-43f6-ac8e-e45716488e02" />
 
 <img width="446" height="317" alt="python script run final" src="https://github.com/user-attachments/assets/fcd655e2-72b9-426e-8508-043ec07d78fe" />
 
