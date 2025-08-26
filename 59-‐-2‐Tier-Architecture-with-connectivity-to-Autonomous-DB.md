@@ -78,7 +78,7 @@
 
 <br>
 
-**The form opens with default IP - 127.0.0.1. Change it to the Instance Public IP - 193.122.141.53**
+### The form opens with default IP - 127.0.0.1. Change it to the Instance Public IP - 193.122.141.53
 <br>
 <img width="279" height="185" alt="open web form_1_1" src="https://github.com/user-attachments/assets/6b821c18-c5e7-451d-b79f-13c1a3ad19d2" />
 
@@ -98,8 +98,5 @@
 
 <img width="316" height="208" alt="View_data_2" src="https://github.com/user-attachments/assets/8e916f71-3196-4665-86a6-c5cdf8e1d72c" />
 
-
-
-
-
+### As part of 2-Tier Architecture, We have successfully inserted data from the Instance in the App Tier to the Oracle Autonomous DB in the DB Tier
 
