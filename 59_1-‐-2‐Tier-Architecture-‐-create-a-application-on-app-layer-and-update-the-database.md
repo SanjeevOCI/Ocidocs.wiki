@@ -308,7 +308,7 @@ python3 /var/www/html/app.py
 
 ### A) Allow App → DB (SQL\*Net)
 
-Create an **ingress rule on the DB NSG/SecList** to allow **TCP 1522** from **App Subnet CIDR** (`<APP_SUBNET_CIDR>`). This enables the VM to reach ADB.
+Create an **ingress rule on the DB NSG/SecList** to allow **TCP 1522** from **App Subnet CIDR** (`10.1.1.0/24`). This enables the VM to reach ADB.
 
 ![IMPORTANT rule to connect to autonomous DB](https://github.com/user-attachments/assets/42e36055-edde-4d42-8071-c18fdd18ae63)
 
