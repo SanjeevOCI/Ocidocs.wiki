@@ -130,7 +130,7 @@ Run it:
 
 ```bash
 cd /var/www/html
-python3 db_connection.py
+python db_connection.py
 # Output: Table created successfully.
 ```
 
@@ -180,87 +180,105 @@ Create `/var/www/html/index.html`:
 Create `/var/www/html/app.py`:
 
 ```python
-from flask import Flask, request, redirect, render_template_string
+from flask import Flask, render_template_string, request, redirect, url_for
 import oracledb
 
 app = Flask(__name__)
 
+# Oracle DB connection details
 wallet_location = "/var/www/html/Wallet_testdb"
 dsn = "testdb_high"
 db_user = "admin"
-db_pass = "<DB_PASSWORD>"
+db_password = "Opccompute@2025"
+wallet_password = "Opccompute@2025"
 
-HTML_TABLE = """
+form_html = """
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Database Records</title>
-  <style>
-    body { background-color:#0074D9; color:#fff; font-family:Arial, sans-serif; }
-    table { width:60%; margin:40px auto; border-collapse:collapse; background:rgba(0,0,0,0.2);}
-    th,td { padding:10px; border:1px solid #fff; }
-    th { background:#001f3f; }
-    a { color:#fff; text-decoration:underline; }
-  </style>
+    <title>Insert Data</title>
 </head>
 <body>
-  <h2 style=\"text-align:center;\">Database Records</h2>
-  <table>
-    <tr><th>ID</th><th>Name</th><th>Age</th></tr>
-    {% for row in rows %}
-    <tr>
-      <td>{{row[0]}}</td><td>{{row[1]}}</td><td>{{row[2]}}</td>
-    </tr>
-    {% endfor %}
-  </table>
-  <div style=\"text-align:center;\"><a href=\"/\">Back to Form</a></div>
+    <h2>Insert Name & Age</h2>
+    <form method="POST" action="/">
+        Name: <input type="text" name="name" required><br>
+        Age: <input type="number" name="age" required><br>
+        <input type="submit" value="Submit">
+    </form>
+    <form method="GET" action="/view">
+        <button type="submit">View Data</button>
+    </form>
+    {% if message %}
+        <p style="color:green;">{{ message }}</p>
+    {% endif %}
 </body>
 </html>
 """
 
-@app.route('/', methods=['GET'])
-def index():
-    with open('/var/www/html/index.html') as f:
-        return f.read()
+view_html = """
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Data</title>
+</head>
+<body>
+    <h2>Data in my_table</h2>
+    <table border="1">
+        <tr><th>ID</th><th>Name</th><th>Age</th></tr>
+        {% for row in rows %}
+        <tr>
+            <td>{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <a href="/">Back to Form</a>
+</body>
+</html>
+"""
 
-@app.route('/insert', methods=['POST'])
-def insert():
-    name = request.form['name']
-    age = request.form['age']
-    connection = oracledb.connect(
+def get_connection():
+    return oracledb.connect(
         user=db_user,
-        password=db_pass,
+        password=db_password,
         dsn=dsn,
         config_dir=wallet_location,
         wallet_location=wallet_location,
-        wallet_password=db_pass
+        wallet_password=wallet_password
     )
-    cursor = connection.cursor()
-    cursor.execute("INSERT INTO my_table (name, age) VALUES (:1, :2)", [name, age])
-    connection.commit()
-    cursor.close()
-    connection.close()
-    return redirect('/view')
 
-@app.route('/view', methods=['GET'])
-def view():
-    connection = oracledb.connect(
-        user=db_user,
-        password=db_pass,
-        dsn=dsn,
-        config_dir=wallet_location,
-        wallet_location=wallet_location,
-        wallet_password=db_pass
-    )
-    cursor = connection.cursor()
-    cursor.execute("SELECT id, name, age FROM my_table ORDER BY id")
+@app.route("/", methods=["GET", "POST"])
+def insert_data():
+    message = ""
+    if request.method == "POST":
+        name = request.form["name"]
+        age = request.form["age"]
+        try:
+            conn = get_connection()
+            cursor = conn.cursor()
+            cursor.execute("INSERT INTO my_table (name, age) VALUES (:1, :2)", (name, age))
+            conn.commit()
+            message = "Data submitted successfully."
+        except Exception as e:
+            message = f"Error: {e}"
+        finally:
+            cursor.close()
+            conn.close()
+    return render_template_string(form_html, message=message)
+
+@app.route("/view")
+def view_data():
+    conn = get_connection()
+    cursor = conn.cursor()
+    cursor.execute("SELECT id, name, age FROM my_table")
     rows = cursor.fetchall()
     cursor.close()
-    connection.close()
-    return render_template_string(HTML_TABLE, rows=rows)
+    conn.close()
+    return render_template_string(view_html, rows=rows)
 
-if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=5000)
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000)
 ```
 
 Install (if not already):
