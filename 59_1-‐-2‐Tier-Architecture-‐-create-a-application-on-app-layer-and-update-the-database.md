@@ -59,18 +59,18 @@ Follow the standard ADB provisioning wizard. Suggested: **Always Free**/Dev‑fr
 
 ![Autonomous Database Provisioning\_9](https://github.com/user-attachments/assets/129467d3-eaf9-40eb-a396-0417485de64f)
 
-![Autonomous Database Provisioning\_10](https://github.com/user-attachments/assets/692ccbbd-8d2c-466d-a1e0-1a9ddd9aea55)
-
-![Autonomous Database Provisioning\_11](https://github.com/user-attachments/assets/28f1810d-aca0-4823-88a5-4b4e01d4269a)
-
-![Autonomous Database Provisioning\_12](https://github.com/user-attachments/assets/8c68a4d5-0b79-4015-811a-2417e54c1d90)
-
 **Then:**
 
 1. From ADB details page, click **DB Connection** → **Download Wallet**.
 2. Securely copy the wallet zip to the App VM (e.g., `/var/www/html/Wallet_testdb`).
 
 > **Security tip:** Keep wallet and credentials in a protected directory with least privileges; avoid committing to Git.
+
+![Autonomous Database Provisioning\_10](https://github.com/user-attachments/assets/692ccbbd-8d2c-466d-a1e0-1a9ddd9aea55)
+
+![Autonomous Database Provisioning\_11](https://github.com/user-attachments/assets/28f1810d-aca0-4823-88a5-4b4e01d4269a)
+
+![Autonomous Database Provisioning\_12](https://github.com/user-attachments/assets/8c68a4d5-0b79-4015-811a-2417e54c1d90)
 
 ---
 
