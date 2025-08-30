@@ -11,3 +11,8 @@ Create Internet Gateway and attach to Web Subnet
 <img width="803" height="344" alt="3_Tier_Spoke_SL_Rules_4" src="https://github.com/user-attachments/assets/2a661be6-6fe9-4bd2-a703-5b4c21901b70" />
 <img width="809" height="317" alt="3_Tier_Spoke_Web Subnet_Route Table_5" src="https://github.com/user-attachments/assets/45244427-f94e-4239-a78c-433ea16888eb" />
 <img width="686" height="233" alt="3_Tier_IGW Rule Web Subnet_6" src="https://github.com/user-attachments/assets/e5527b6f-c340-46ad-987f-979fc5a29a92" />
+
+
+Create BastionServer(Public IP) in Web Subnet & ApplicationServer(No Public IP) in App Subnet
+
+
