@@ -1,23 +1,39 @@
-We successfully created a 2‑Tier application where the App VM inserts and reads data from Oracle Autonomous DB securely over OCI networking.
+# OCI Application Deployment
 
-Next Step - We need to create a 3‑Tier application where we have 3 subnets - Web, App & DB. The application in the App Instance(App Subnet) is accessible through a Load Balancer in Web Subnet and is able to insert and read data from Oracle Autonomous DB(DB Subnet) securely over OCI networking.
+## ✅ Completed: 2-Tier Architecture
+We successfully created a **2-Tier application** where the **App VM** inserts and reads data from **Oracle Autonomous DB** securely over **OCI networking**.
 
-We will have the following setup
+---
 
-1) Spoke_VCN - 10.1.0.0/16
+## 🚀 Next Step: 3-Tier Architecture
+We need to create a **3-Tier application** with three subnets (**Web, App & DB**).
 
-2) Three Subnets, each with their own custom Security List and Route Table
-Spoke_Web_Subnet (10.1.1.0/24) --> Internet Gateway attached
-Spoke_App_Subnet (10.1.2.0/24) 
-Spoke_DB_Subnet (10.1.3.0/24) 
+- The **application** in the **App Instance (App Subnet)** is accessible through a **Load Balancer** in the **Web Subnet**.  
+- The **App** is able to **insert and read data** from **Oracle Autonomous DB (DB Subnet)** securely over **OCI networking**.
 
-3) Autonomous Database created as part of 2-Tier Architecture
+---
 
-4) Created BastionServer in Web Subnet as per the Custom Image (Configured & added wallet in /var/www/html
+## 🔹 Planned Setup
 
-5) Created App_Server in App Subnet using the same Custom Image.
+### VCN
+- **Spoke_VCN**: `10.1.0.0/16`
 
-6) Created Load Balancer in Web Subnet
+### Subnets
+- **Spoke_Web_Subnet (10.1.1.0/24)** → Internet Gateway attached  
+- **Spoke_App_Subnet (10.1.2.0/24)**  
+- **Spoke_DB_Subnet (10.1.3.0/24)**  
+
+Each subnet will have its own **custom Security List** and **Route Table**.
+
+---
+
+## 🔹 Components
+
+- **Autonomous Database** → Created earlier as part of 2-Tier Architecture  
+- **Bastion Server** → In Web Subnet (from custom image, wallet configured in `/var/www/html`)  
+- **App Server** → In App Subnet (from the same custom image)  
+- **Load Balancer** → In Web Subnet
+
 
 <img width="515" height="338" alt="3_Tier_Load_Balancer1_9" src="https://github.com/user-attachments/assets/7b25bd64-cc7c-4acf-a136-95e50e6ddc61" /><BR>
 <img width="668" height="323" alt="3_Tier_Load_Balancer2_3" src="https://github.com/user-attachments/assets/a033497f-06e0-412d-b94d-4c65bd0d7106" /><BR>
