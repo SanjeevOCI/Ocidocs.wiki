@@ -1,18 +1,50 @@
-Create Spoke VCN
+We successfully created a 2‑Tier application where the App VM inserts and reads data from Oracle Autonomous DB securely over OCI networking.
 
-Create 3 Subnets
+Next Step - We need to create a 3‑Tier application where we have 3 subnets - Web, App & DB. The application in the App Instance(App Subnet) is accessible through a Load Balancer in Web Subnet and is able to insert and read data from Oracle Autonomous DB(DB Subnet) securely over OCI networking.
 
-Create Internet Gateway and attach to Web Subnet
+We will have the following setup
+
+1) Spoke_VCN - 10.1.0.0/16
+
+2) Three Subnets, each with their own custom Security List and Route Table
+Spoke_Web_Subnet (10.1.1.0/24) --> Internet Gateway attached
+Spoke_App_Subnet (10.1.2.0/24) 
+Spoke_DB_Subnet (10.1.3.0/24) 
+
+3) Autonomous Database created as part of 2-Tier Architecture
+
+4) Created BastionServer in Web Subnet as per the Custom Image (Configured & added wallet in /var/www/html
+
+5) Created App_Server in App Subnet using the same Custom Image.
+
+6) Created Load Balancer in Web Subnet
+
+<img width="515" height="338" alt="3_Tier_Load_Balancer1_9" src="https://github.com/user-attachments/assets/7b25bd64-cc7c-4acf-a136-95e50e6ddc61" />
+<img width="668" height="323" alt="3_Tier_Load_Balancer2_3" src="https://github.com/user-attachments/assets/a033497f-06e0-412d-b94d-4c65bd0d7106" />
+<img width="963" height="369" alt="3_Tier_Load_Balancer2_4" src="https://github.com/user-attachments/assets/ce359118-83ca-43e7-8d9a-5f5075ed843b" />
+<img width="494" height="164" alt="3_Tier_Load_Balancer2_5" src="https://github.com/user-attachments/assets/68ce9a5d-88d2-4647-a959-df2be5a768b3" />
+<img width="491" height="320" alt="3_Tier_Load_Balancer2_6" src="https://github.com/user-attachments/assets/932a5153-83ac-4346-9ae6-6a7b7e2a1ad9" />
+<img width="943" height="384" alt="3_Tier_Load_Balancer2_7" src="https://github.com/user-attachments/assets/b981f143-a727-4d38-b8ba-446213ff4c50" />
+<img width="943" height="382" alt="3_Tier_Load_Balancer2_8" src="https://github.com/user-attachments/assets/7df144da-31d1-4df6-9315-414d3751aa98" />
+<img width="943" height="380" alt="3_Tier_Load_Balancer2_9" src="https://github.com/user-attachments/assets/f9e807a7-91b2-4538-a39c-14cf548859b9" />
+<img width="345" height="176" alt="3_Tier_Load_Balancer2_10" src="https://github.com/user-attachments/assets/993691ec-d5d2-4705-a1af-de63029d7b5d" />
+<img width="933" height="348" alt="3_Tier_Load_Balancer2_11" src="https://github.com/user-attachments/assets/595d2607-8b16-4e95-aec7-4e408564f059" />
+<img width="942" height="381" alt="3_Tier_Load_Balancer2_12" src="https://github.com/user-attachments/assets/b5543a88-ccd0-459b-9d8e-031b0deaa1df" />
+<img width="701" height="204" alt="3_Tier_Load_Balancer_Up" src="https://github.com/user-attachments/assets/86335cc4-00f2-46ca-a00c-6073016c9b47" />
 
 
-<img width="583" height="305" alt="3_Tier_Spoke_VCN_1" src="https://github.com/user-attachments/assets/14f4c24b-2ca0-48ba-b1dd-d6953a4a3e9b" />
-<img width="737" height="314" alt="3_Tier_Spoke Subnets_2" src="https://github.com/user-attachments/assets/a33fa288-9190-4cac-91d8-0f5e31be2b53" />
-<img width="797" height="198" alt="3_Tier_Spoke_IGW_Web Subnet_3" src="https://github.com/user-attachments/assets/0898fdba-4af7-485a-98b5-727df30d72ef" />
-<img width="803" height="344" alt="3_Tier_Spoke_SL_Rules_4" src="https://github.com/user-attachments/assets/2a661be6-6fe9-4bd2-a703-5b4c21901b70" />
-<img width="809" height="317" alt="3_Tier_Spoke_Web Subnet_Route Table_5" src="https://github.com/user-attachments/assets/45244427-f94e-4239-a78c-433ea16888eb" />
-<img width="686" height="233" alt="3_Tier_IGW Rule Web Subnet_6" src="https://github.com/user-attachments/assets/e5527b6f-c340-46ad-987f-979fc5a29a92" />
 
 
-Create BastionServer(Public IP) in Web Subnet & ApplicationServer(No Public IP) in App Subnet
+
+<img width="698" height="347" alt="3_Tier_Web_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/d7d45993-6be1-4210-979a-ed3438239cd3" />
+<img width="755" height="338" alt="3_Tier_DB_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/78158f69-2be3-4722-9f68-ef28fe67bc11" />
+<img width="768" height="315" alt="3_Tier_App_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/060e7f33-9888-4384-ab40-7b812cac8054" />
+<img width="686" height="233" alt="3_Tier_IGW Rule Web Subnet_6" src="https://github.com/user-attachments/assets/d9dc4c82-b92f-424d-9889-1949fa44daf4" />
+
+
+<img width="262" height="190" alt="3_Tier_data insert1" src="https://github.com/user-attachments/assets/4d847cbd-7e97-47b8-a374-dac4fe9f5729" />
+<img width="276" height="214" alt="3_Tier_data insert2" src="https://github.com/user-attachments/assets/bf2a9658-b5d9-4bd4-836c-795c8781f078" />
+<img width="293" height="206" alt="3_Tier_data insert3" src="https://github.com/user-attachments/assets/ed8e03f5-d28e-471a-bcb1-50fa5551efe2" />
+
 
 
