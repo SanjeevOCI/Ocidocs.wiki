@@ -56,7 +56,7 @@ Each subnet will have its own **custom Security List** and **Route Table**.
 <img width="768" height="315" alt="3_Tier_App_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/060e7f33-9888-4384-ab40-7b812cac8054" /><BR>
 <img width="686" height="233" alt="3_Tier_IGW Rule Web Subnet_6" src="https://github.com/user-attachments/assets/d9dc4c82-b92f-424d-9889-1949fa44daf4" /><BR>
 
-**Login to Bastion server and then SSH to the Application Server. Run the App.py script in /var/www/html **
+**Login to Bastion server and then SSH to the Application Server. Run the App.py script in /var/www/html**
 
 <BR><img width="752" height="253" alt="3_Tier_app script run in app server" src="https://github.com/user-attachments/assets/e9b5d9ef-77f6-4504-b92d-694700939447" /><BR>
 <img width="262" height="190" alt="3_Tier_data insert1" src="https://github.com/user-attachments/assets/4d847cbd-7e97-47b8-a374-dac4fe9f5729" /><BR>
