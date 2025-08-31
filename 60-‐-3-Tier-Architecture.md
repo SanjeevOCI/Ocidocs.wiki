@@ -39,11 +39,10 @@ Spoke_DB_Subnet (10.1.3.0/24)
 <img width="698" height="347" alt="3_Tier_Web_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/d7d45993-6be1-4210-979a-ed3438239cd3" />
 <img width="755" height="338" alt="3_Tier_DB_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/78158f69-2be3-4722-9f68-ef28fe67bc11" />
 <img width="768" height="315" alt="3_Tier_App_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/060e7f33-9888-4384-ab40-7b812cac8054" />
-<img width="686" height="233" alt="3_Tier_IGW Rule Web Subnet_6" src="https://github.com/user-attachments/assets/d9dc4c82-b92f-424d-9889-1949fa44daf4" />
-
-
-<img width="262" height="190" alt="3_Tier_data insert1" src="https://github.com/user-attachments/assets/4d847cbd-7e97-47b8-a374-dac4fe9f5729" />
-<img width="276" height="214" alt="3_Tier_data insert2" src="https://github.com/user-attachments/assets/bf2a9658-b5d9-4bd4-836c-795c8781f078" />
+<img width="686" height="233" alt="3_Tier_IGW Rule Web Subnet_6" src="https://github.com/user-attachments/assets/d9dc4c82-b92f-424d-9889-1949fa44daf4" /><BR>
+<img width="752" height="253" alt="3_Tier_app script run in app server" src="https://github.com/user-attachments/assets/e9b5d9ef-77f6-4504-b92d-694700939447" /><BR>
+<img width="262" height="190" alt="3_Tier_data insert1" src="https://github.com/user-attachments/assets/4d847cbd-7e97-47b8-a374-dac4fe9f5729" /><BR>
+<img width="276" height="214" alt="3_Tier_data insert2" src="https://github.com/user-attachments/assets/bf2a9658-b5d9-4bd4-836c-795c8781f078" /><BR>
 <img width="293" height="206" alt="3_Tier_data insert3" src="https://github.com/user-attachments/assets/ed8e03f5-d28e-471a-bcb1-50fa5551efe2" />
 
 
