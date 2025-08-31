@@ -51,15 +51,20 @@ Each subnet will have its own **custom Security List** and **Route Table**.
 
 **All 3 Subnets have dedicated Security List rules**
 
-<BR><img width="698" height="347" alt="3_Tier_Web_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/d7d45993-6be1-4210-979a-ed3438239cd3" /><BR>
+<img width="698" height="347" alt="3_Tier_Web_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/d7d45993-6be1-4210-979a-ed3438239cd3" /><BR>
 <img width="755" height="338" alt="3_Tier_DB_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/78158f69-2be3-4722-9f68-ef28fe67bc11" /><BR>
 <img width="768" height="315" alt="3_Tier_App_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/060e7f33-9888-4384-ab40-7b812cac8054" /><BR>
 <img width="686" height="233" alt="3_Tier_IGW Rule Web Subnet_6" src="https://github.com/user-attachments/assets/d9dc4c82-b92f-424d-9889-1949fa44daf4" /><BR>
-Login to Bastion server and then SSH to the Application Server. Run the App.py script in /var/www/html <BR>
-<img width="752" height="253" alt="3_Tier_app script run in app server" src="https://github.com/user-attachments/assets/e9b5d9ef-77f6-4504-b92d-694700939447" /><BR>
+
+**Login to Bastion server and then SSH to the Application Server. Run the App.py script in /var/www/html **
+
+<BR><img width="752" height="253" alt="3_Tier_app script run in app server" src="https://github.com/user-attachments/assets/e9b5d9ef-77f6-4504-b92d-694700939447" /><BR>
 <img width="262" height="190" alt="3_Tier_data insert1" src="https://github.com/user-attachments/assets/4d847cbd-7e97-47b8-a374-dac4fe9f5729" /><BR>
 <img width="276" height="214" alt="3_Tier_data insert2" src="https://github.com/user-attachments/assets/bf2a9658-b5d9-4bd4-836c-795c8781f078" /><BR>
 <img width="293" height="206" alt="3_Tier_data insert3" src="https://github.com/user-attachments/assets/ed8e03f5-d28e-471a-bcb1-50fa5551efe2" />
 
 
+## ✅ Summary
+
+We created a **3‑Tier application** where the **App VM** inserts and reads data from **Oracle Autonomous DB** securely over OCI networking. 
 
