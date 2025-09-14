@@ -1,16 +1,26 @@
+This lab demonstrates how to create a Virtual Cloud Network (VCN) in Oracle Cloud Infrastructure (OCI) using Terraform and attach an Internet Gateway for public access.
 
-### **1. Go to the link --> https://docs.oracle.com/en-us/iaas/tools/terraform-provider-oci/6.31.0/docs/r/identity_compartment.html & search for "oci_core_vcn" to get the VCN creation template**
+---
+
+### **1. Get the VCN Creation Template**
+
+Go to [Terraform Provider OCI Docs](https://docs.oracle.com/en-us/iaas/tools/terraform-provider-oci/6.31.0/docs/r/identity_compartment.html)  
+and search for **oci_core_vcn** to get the VCN creation template.
+
+---
 
 
 ![55_Terraform_OCI VCN_Internet Gateway_1](https://github.com/user-attachments/assets/81e59bc1-a135-457b-a62f-e79e4df28e91)
 
 ![55_Terraform_OCI VCN_Internet Gateway_2](https://github.com/user-attachments/assets/940f3402-5bf5-47b8-8bb8-6443306b1414)
 
+---
 
 ### **2. Navigate to Code Editor**
 
 ![55_Terraform_OCI VCN_Internet Gateway_3](https://github.com/user-attachments/assets/871fe1a1-b1d0-4296-a0cf-297ed07b0827)
 
+---
 
 ### **3. Write Terraform Code to Create a VCN**
 Create a new directory for your Terraform project and add the following files:
