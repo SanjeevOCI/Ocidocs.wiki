@@ -149,5 +149,3 @@ terraform destroy -var="compartment_id=<your_compartment_ocid>"
 ```
 
 ---
-
-Let me know if you need further assistance!
