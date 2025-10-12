@@ -1,3 +1,23 @@
+# 16 – Object Storage to Instance Connectivity using OCI API & CLI
+
+**Objective:** Establish API-based connectivity between **OCI Object Storage** and a **Compute instance**, configure OCI CLI, and perform file transfers securely.  
+
+---
+
+## 🧭 Architecture Overview
+
+![Architecture Diagram](https://github.com/user-attachments/assets/d42f7497-b18a-4480-92ed-4eb1bb8c182f)  
+*Figure 1. High-level architecture: Object Storage ↔ Instance API connectivity*
+
+---
+
+## ✅ Prerequisites
+
+   - A **Bastion (public)** VM for access
+   - A **Private Application VM** (target for API access)
+   - Proper NSG/SecList rules between Bastion ↔ App VM
+
+
 ## Object storage_to_instance through API connectivity
 
 Objective- API connectivity between Object Storage and a Compute instance in Oracle Cloud Infrastructure (OCI)
@@ -65,6 +85,16 @@ Objective- API connectivity between Object Storage and a Compute instance in Ora
 ![OCI CLI Install_8](https://github.com/user-attachments/assets/ff59a5be-b80d-4297-bd17-e8d68e99bd1c)
 
 ![Sample file uploaded to bucket](https://github.com/user-attachments/assets/219a9ffc-a130-4949-8c24-9ad9f8255f10)
+
+## ✅ Summary
+
+- Set up network connectivity between Bastion and Private App VM
+- Installed and configured OCI CLI for API access
+- Created API keys and configured user authentication
+- Created an Object Storage bucket
+- Uploaded and retrieved objects securely via CLI
+
+This approach is ideal for private workloads, secure backups, or headless automation without exposing Object Storage via public endpoints.
 
 
 
