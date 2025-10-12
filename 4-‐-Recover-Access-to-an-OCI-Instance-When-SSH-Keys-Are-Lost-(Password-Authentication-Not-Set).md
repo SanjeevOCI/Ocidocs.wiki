@@ -114,6 +114,7 @@ sudo passwd opc
 4. Add your new public key to the authorized_keys file of the problematic instance user.
 
 This method requires both instances to be reachable over the same subnet and proper NSG/SecList rules.
+
 ---
 
 ## 📝 Key Notes
