@@ -1,4 +1,18 @@
-# Steps to Resize Block Volumes
+# Resize and Extend Block Volumes on OCI Compute Instances
+
+**Applies to:** OCI Linux compute instances with OCID block volumes  
+**Goal:** Increase a block volume’s size and extend the filesystem on the instance so that extra space becomes usable.
+
+---
+
+## ✅ Prerequisites
+
+- A running **OCI Compute instance** with a **block volume** attached (e.g. `/dev/sdb`)  
+- Sudo access on the Linux instance  
+- Current block volume size (e.g. 50 GB)  
+- Understanding of partitions, logical volumes (if applicable), and filesystems (e.g. ext4, XFS)
+
+---
 
 First step is to resize the block volume in OCI
 
@@ -179,3 +193,15 @@ in below screen, we can see **total PE, allocated PE** and **free PE**
 12. Finally, as shown in the screen below, running df -h confirms that the logical volume has been extended to the required size
 
 ![Block_Volume_Resizing_22](https://github.com/user-attachments/assets/d697e4e0-6ad8-41e1-950b-b7929f3f5068)
+
+## 8. ✅ Summary
+
+In this lab, we increased the size of an OCI block volume and extended it all the way into our OS’s filesystem.  
+We learned to:
+
+- Resize the block volume via OCI console  
+- Rescan the block device inside Linux  
+- Grow partition and/or LVM structures (PV, VG, LV)  
+- Expand the filesystem (ext4/XFS) to make the extra space usable  
+
+This operation is essential during scale-ups, storage extensions, or when application load grows.
