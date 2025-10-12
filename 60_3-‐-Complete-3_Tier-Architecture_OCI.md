@@ -1,251 +1,179 @@
-# 3-Tier Architecture: Load Balancer (Web Tier) → App VM (App Tier) → Oracle Autonomous DB (DB Tier)
+# 🏗️ OCI 3-Tier Architecture — Web, App & Autonomous DB
 
-> 🎯 **Goal**: Build a **3-Tier Application Architecture** on OCI with:
->
-> - Web Subnet (Load Balancer, Public)  
-> - App Subnet (App VM, Private with NAT)  
-> - DB Subnet (Autonomous DB, Private/Public with restricted ingress)  
-> - Secure NSG/Security Lists, proper route tables, Bastion, and validation.
+> Goal: Build a **3-Tier Architecture** on OCI with Web, App, and DB tiers.  
+> The Web tier exposes the application via a **Load Balancer**, the App tier hosts the business logic (Flask app), and the DB tier uses **Oracle Autonomous Database** for data persistence.
 
 ---
 
 ## ✅ Prerequisites
 
-- OCI tenancy with privileges to create **VCNs**, **Subnets**, **Gateways**, **Load Balancers**, **Compute**, **ADB**.  
-- Wallet already downloaded from ADB or provision ADB in this lab.  
-- SSH key pair to access VMs through Bastion.  
-- ADB TNS alias (e.g., `testdb_high`) and wallet path `/var/www/html/Wallet_testdb`.  
-- Flask app + `oracledb` installed as per the [2-Tier lab](59_1-2-Tier-Architecture-…).
-
-> **Naming used in this lab**
->
-> - VCN: `Spoke_VCN` (CIDR: `10.1.0.0/16`)  
-> - Web Subnet: `10.1.1.0/24`  
-> - App Subnet: `10.1.2.0/24`  
-> - DB Subnet: `10.1.3.0/24`  
-> - Flask Port: `5000`
+- OCI tenancy with rights to create **VCN/Subnets**, **Compute**, **Load Balancer**, and **Autonomous DB**  
+- 3 Subnets (Web / App / DB), each with appropriate Route Tables and Security Lists  
+- Wallet access for ADB (downloaded and stored securely)  
+- Linux VMs (Oracle Linux preferred) with sudo access
 
 ---
 
-## 🧭 Architecture Diagram
+## 🧭 Architecture Overview
 
-**Tier 1 – Web** → **Tier 2 – App** → **Tier 3 – DB (ADB)**
+**Web Tier** → Load Balancer (Public Subnet)  
+**App Tier** → Application VM (Private Subnet)  
+**DB Tier** → Autonomous DB (Private Subnet)
 
-- Web subnet contains **public Load Balancer** & Bastion  
-- App subnet hosts **private App VM**  
-- DB subnet hosts **Autonomous DB (Private Endpoint)**  
-- Secure NSGs per tier  
-- Tiered routing: IGW → Web | NAT → App | Isolated DB
 
-![3_Tier_Architecture_Diagram](images/oci-3tier/00-architecture-diagram.png)
 
----
+User → LB (Web) → App VM (App Subnet) → Autonomous DB (DB Subnet)
 
-## 1️⃣ Create Compartment
 
-☰ → **Identity & Security** → **Compartments** → **Create Compartment**  
-- Name: `comp-3tier`  
-- Description: For 3-tier lab  
-- Parent: root
+### VCN & Subnets
 
-✅ **Expected Result**: Compartment `comp-3tier` created.
+| Component              | CIDR             | Purpose         |
+|-------------------------|------------------|-----------------|
+| Spoke_VCN              | 10.1.0.0/16      | Network base    |
+| Web Subnet             | 10.1.1.0/24      | Load Balancer   |
+| App Subnet             | 10.1.2.0/24      | Application VM  |
+| DB Subnet              | 10.1.3.0/24      | Autonomous DB   |
 
 ---
 
-## 2️⃣ Create VCN and Subnets
+## 1️⃣ Provision Autonomous Database (DB Tier)
 
-☰ → **Networking** → **Virtual Cloud Networks** → **Start VCN Wizard**
+Follow the ADB creation wizard:
 
-- Choose **VCN with Internet Connectivity**  
-- VCN Name: `Spoke_VCN`  
-- CIDR: `10.1.0.0/16`  
-- Compartment: `comp-3tier`
+1. ☰ → Oracle Database → Autonomous Database → **Create Autonomous Database**
+2. Choose **ATP/ADW**, workload size (Always Free / Dev)
+3. Configure network (Private endpoint recommended for production)
+4. Set admin password and create DB
 
-Subnets:
+![Autonomous Database Provisioning_1](https://github.com/user-attachments/assets/7a223c40-703f-42aa-b4f5-74097d3501aa)
+![Autonomous Database Provisioning_2](https://github.com/user-attachments/assets/c0c99f03-4483-48ec-b8f8-ee99dd875f66)
+![Autonomous Database Provisioning_3](https://github.com/user-attachments/assets/ed9a7786-50d8-4d66-8667-027fc3315a0f)
+![Autonomous Database Provisioning_4](https://github.com/user-attachments/assets/d8f26432-81bb-4a42-aa03-5e5183ce5007)
 
-| Subnet        | CIDR          | Type    | Purpose        |
-|---------------|---------------|---------|---------------|
-| Web Subnet    | 10.1.1.0/24   | Public  | Load Balancer + Bastion |
-| App Subnet    | 10.1.2.0/24   | Private | Application Server |
-| DB Subnet     | 10.1.3.0/24   | Private | Autonomous DB |
+Once provisioned:
 
-✅ **Expected Result**: VCN with 3 subnets created.
+- Click **DB Connection** → **Download Wallet**  
+- Securely copy & extract to App VM at:  
 
----
 
-## 3️⃣ Create Gateways (IGW + NAT)
+/var/www/html/Wallet_testdb
 
-### Internet Gateway
-☰ → **Networking** → **VCN** → `Spoke_VCN` → **Internet Gateways** → **Create**
+- Keep credentials private (chmod appropriately).
 
-- Name: `igw-3tier`  
-- Attach to Default Route Table → Add `0.0.0.0/0` via IGW
-
-### NAT Gateway
-☰ → **Networking** → **NAT Gateways** → **Create NAT Gateway**  
-- Name: `nat-3tier`  
-- Attach to VCN
-
-✅ **Expected Result**: IGW routes for Web, NAT for App outbound, DB isolated.
+![Autonomous Database Provisioning_10](https://github.com/user-attachments/assets/692ccbbd-8d2c-466d-a1e0-1a9ddd9aea55)
 
 ---
 
-## 4️⃣ Route Tables
+## 2️⃣ Prepare App VM
 
-Create separate route tables for App subnet:
+SSH to your **App VM** in the **App Subnet** and install:
 
-- ☰ → **VCN** → **Route Tables** → **Create Route Table**
-  - Name: `rt-app`
-  - Add rule:
-    - Destination: `0.0.0.0/0`
-    - Target: NAT Gateway
-- Associate `rt-app` with **App Subnet**
+```bash
+sudo yum install -y python3-pip
+pip3 install --upgrade pip
+pip3 install oracledb flask
 
-DB Subnet can keep default (no outbound).
 
-✅ **Expected Result**: Proper routing between subnets and Internet.
+Ensure wallet files (tnsnames.ora, sqlnet.ora, etc.) are in /var/www/html/Wallet_testdb.
 
----
+3️⃣ Create Table in ADB
 
-## 5️⃣ NSGs / Security Lists
+On the App VM, create db_connection.py:
 
-Use NSGs for clarity:
+import oracledb
 
-- Create `nsg-web`, `nsg-app`, `nsg-db`
+wallet_location = "/var/www/html/Wallet_testdb"
+dsn = "testdb_high"
 
-### NSG Rules
+connection = oracledb.connect(
+    user="admin",
+    password="<DB_PASSWORD>",
+    dsn=dsn,
+    config_dir=wallet_location,
+    wallet_location=wallet_location,
+    wallet_password="<WALLET_PASSWORD>"
+)
 
-**nsg-web**
-- Ingress 80/443 from `0.0.0.0/0` (for LB)
-- Ingress 22 (for Bastion admin IPs)
-- Egress: Allow all
+cursor = connection.cursor()
+cursor.execute("""
+CREATE TABLE my_table (
+    id NUMBER GENERATED BY DEFAULT AS IDENTITY,
+    name VARCHAR2(100),
+    age NUMBER,
+    PRIMARY KEY (id)
+)
+""")
+print("Table created successfully.")
+cursor.close()
+connection.close()
 
-**nsg-app**
-- Ingress from Web subnet CIDR (`10.1.1.0/24`) on port 5000 (Flask)  
-- Egress: Allow DB subnet and NAT
 
-**nsg-db**
-- Ingress from App subnet (`10.1.2.0/24`) on TCP 1522 (ADB)  
-- Egress: Internal only
+Run it:
 
-Associate each NSG with corresponding subnet.
+python3 /var/www/html/db_connection.py
 
-✅ **Expected Result**: Layered security per tier.
 
----
+Expected:
+✅ “Table created successfully.”
 
-## 6️⃣ Bastion Host (Web Subnet)
+4️⃣ Deploy Flask App (Application Tier)
 
-☰ → **Bastion** → **Create Bastion**
+Create app.py in /var/www/html (same as 2-Tier lab):
 
-- Name: `bastion-3tier`  
-- Subnet: Web Subnet (public)  
-- Allow your IP CIDR  
-- Add SSH public key
+Implements / route for insert form
 
-✅ Bastion ready for SSH into App VM and DB subnet resources.
+/view route to display rows
 
----
+Connects to ADB using wallet
 
-## 7️⃣ App VM (App Subnet)
+Run:
 
-☰ → **Compute** → **Instances** → **Create**
+python3 /var/www/html/app.py
 
-- Name: `vm-app`
-- Subnet: App Subnet
-- NSG: `nsg-app`
-- Public IP: **No**
-- Shape: `VM.Standard.E2.1.Micro`
-- Image: Oracle Linux / Ubuntu
-- SSH key
 
-Once created:
-- Use Bastion session to SSH into App VM
-- Install Python, Flask, oracledb (same as 2-tier lab)
-- Place Wallet at `/var/www/html/Wallet_testdb`
-- Deploy `app.py` and `db_connection.py`
+App listens on port 5000.
 
-✅ **Expected Result**: App tier can reach DB privately.
+5️⃣ Create Load Balancer (Web Tier)
 
----
+☰ → Networking → Load Balancers → Create Load Balancer
 
-## 8️⃣ Autonomous DB (DB Subnet)
+Choose Public type
 
-If already created in 2-tier lab, reuse. Else:
+Place in Web Subnet
 
-☰ → **Autonomous Transaction Processing / Autonomous Data Warehouse** → **Create**  
-- VCN: `Spoke_VCN`  
-- Subnet: DB Subnet  
-- Choose **Private Endpoint** if possible  
-- Download Wallet after creation
+Backend Set → Add App VM (private IP, port 5000)
 
-In **DB NSG**, ensure port 1522 ingress from App Subnet.
+Create Listener → HTTP : 80 → Forward to backend set
 
-✅ ADB reachable privately from App VM.
+<img width="515" height="338" alt="3_Tier_Load_Balancer1_9" src="https://github.com/user-attachments/assets/7b25bd64-cc7c-4acf-a136-95e50e6ddc61" /><BR>
+<img width="668" height="323" alt="3_Tier_Load_Balancer2_3" src="https://github.com/user-attachments/assets/a033497f-06e0-412d-b94d-4c65bd0d7106" /><BR>
+<img width="963" height="369" alt="3_Tier_Load_Balancer2_4" src="https://github.com/user-attachments/assets/ce359118-83ca-43e7-8d9a-5f5075ed843b" /><BR>
+<img width="494" height="164" alt="3_Tier_Load_Balancer2_5" src="https://github.com/user-attachments/assets/68ce9a5d-88d2-4647-a959-df2be5a768b3" /><BR>
+<img width="491" height="320" alt="3_Tier_Load_Balancer2_6" src="https://github.com/user-attachments/assets/932a5153-83ac-4346-9ae6-6a7b7e2a1ad9" /><BR>
+<img width="943" height="384" alt="3_Tier_Load_Balancer2_7" src="https://github.com/user-attachments/assets/b981f143-a727-4d38-b8ba-446213ff4c50" /><BR>
+<img width="943" height="382" alt="3_Tier_Load_Balancer2_8" src="https://github.com/user-attachments/assets/7df144da-31d1-4df6-9315-414d3751aa98" /><BR>
+<img width="943" height="380" alt="3_Tier_Load_Balancer2_9" src="https://github.com/user-attachments/assets/f9e807a7-91b2-4538-a39c-14cf548859b9" /><BR>
+<img width="345" height="176" alt="3_Tier_Load_Balancer2_10" src="https://github.com/user-attachments/assets/993691ec-d5d2-4705-a1af-de63029d7b5d" /><BR>
+<img width="933" height="348" alt="3_Tier_Load_Balancer2_11" src="https://github.com/user-attachments/assets/595d2607-8b16-4e95-aec7-4e408564f059" /><BR>
+<img width="942" height="381" alt="3_Tier_Load_Balancer2_12" src="https://github.com/user-attachments/assets/b5543a88-ccd0-459b-9d8e-031b0deaa1df" /><BR>
+<img width="701" height="204" alt="3_Tier_Load_Balancer_Up" src="https://github.com/user-attachments/assets/86335cc4-00f2-46ca-a00c-6073016c9b47" /><BR>
 
----
 
-## 9️⃣ Load Balancer (Web Tier)
+**All 3 Subnets have dedicated Security List rules**
 
-☰ → **Networking** → **Load Balancers** → **Create Load Balancer**
+<img width="698" height="347" alt="3_Tier_Web_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/d7d45993-6be1-4210-979a-ed3438239cd3" /><BR>
+<img width="755" height="338" alt="3_Tier_DB_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/78158f69-2be3-4722-9f68-ef28fe67bc11" /><BR>
+<img width="768" height="315" alt="3_Tier_App_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/060e7f33-9888-4384-ab40-7b812cac8054" /><BR>
+<img width="686" height="233" alt="3_Tier_IGW Rule Web Subnet_6" src="https://github.com/user-attachments/assets/d9dc4c82-b92f-424d-9889-1949fa44daf4" /><BR>
 
-- Name: `lb-3tier`
-- Public
-- Subnet: Web Subnet
-- Shape: Flexible
-- Backend: App VM (private IP, port 5000)
-- Listener: HTTP : 80 → backend set (App VM)
+**Login to Bastion server and then SSH to the Application Server. Run the App.py script in /var/www/html**
 
-✅ LB routes external traffic → App tier.
+<BR><img width="752" height="253" alt="3_Tier_app script run in app server" src="https://github.com/user-attachments/assets/e9b5d9ef-77f6-4504-b92d-694700939447" /><BR>
+<img width="262" height="190" alt="3_Tier_data insert1" src="https://github.com/user-attachments/assets/4d847cbd-7e97-47b8-a374-dac4fe9f5729" /><BR>
+<img width="276" height="214" alt="3_Tier_data insert2" src="https://github.com/user-attachments/assets/bf2a9658-b5d9-4bd4-836c-795c8781f078" /><BR>
+<img width="293" height="206" alt="3_Tier_data insert3" src="https://github.com/user-attachments/assets/ed8e03f5-d28e-471a-bcb1-50fa5551efe2" />
 
----
-
-## 🔟 Validation
-
-1. From browser → LB Public IP → should load Flask form.  
-2. Insert data → App writes to ADB.  
-3. Use `/view` to see inserted rows.  
-4. Check NSG logs if blocked.
-
-![3_Tier_app script run](images/oci-3tier/10-app-run.png)
-![3_Tier_data_insert](images/oci-3tier/11-data-insert.png)
-![3_Tier_lb_success](images/oci-3tier/12-lb-success.png)
-
-✅ **Expected Results**:
-- Internet → LB → App works  
-- App → DB works (port 1522)  
-- DB isolated from Internet
-
----
-
-## 🧹 Cleanup
-
-1. Delete Load Balancer  
-2. Terminate App VM  
-3. Delete Bastion  
-4. Delete NAT, IGW, Route Tables, NSGs  
-5. Delete VCN  
-6. Delete Compartment (if created)
-
----
-
-## 🧰 Troubleshooting
-
-- **LB 502/Timeout** → NSG missing port 5000 ingress, or backend health failed  
-- **ADB unreachable** → Check NSG App→DB, wallet path, TNS alias  
-- **Bastion SSH fails** → IP allowlist or subnet misconfiguration  
-- **App crash** → Check Flask logs, Python dependencies
-
----
 
 ## ✅ Summary
 
-You created a **3-Tier architecture** on OCI:
-
-- Web Tier (Public LB + Bastion)  
-- App Tier (Private VM, NAT outbound)  
-- DB Tier (Autonomous DB, private endpoint)  
-- Proper NSGs, route tables, gateways, and app deployment
-
-The **Flask app** serves from App Tier, receives traffic through the **Load Balancer**, and writes to **ADB** over secure private networking.
-
+We created a **3‑Tier application** where the **App VM** inserts and reads data from **Oracle Autonomous DB** securely over OCI networking. 
