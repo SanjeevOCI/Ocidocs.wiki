@@ -356,4 +356,4 @@ If your form loads with `127.0.0.1`, change it to your **VM public IP**.
 
 ## ✅ Summary
 
-You created a **2‑Tier application** where the **App VM** inserts and reads data from **Oracle Autonomous DB** securely over OCI networking. You validated connectivity (port 1522), built a minimal Flask UI, and confirmed DB operations end‑to‑end.
+We have regained access to a locked OCI instance after both the **SSH key pair** is lost and **password authentication** was never enabled.
