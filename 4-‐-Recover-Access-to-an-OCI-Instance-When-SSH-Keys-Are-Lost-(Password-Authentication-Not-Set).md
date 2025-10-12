@@ -1,4 +1,4 @@
-# Recover Access to an OCI Instance When SSH Keys Are Lost (Password Authentication Not Set)
+## Recover Access to an OCI Instance When SSH Keys Are Lost (Password Authentication Not Set)
 
 **Applies to:** OCI Linux instances (opc user)  
 **Goal:** Regain access to a locked OCI instance if both the SSH key pair is lost and password authentication was never enabled.
