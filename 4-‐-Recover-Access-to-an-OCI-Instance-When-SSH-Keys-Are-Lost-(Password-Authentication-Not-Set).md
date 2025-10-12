@@ -105,17 +105,23 @@ sudo systemctl reload sshd
 sudo passwd opc
 ```
 
-✅ After you restore access, you can SSH normally to the instance again.
+1. **Using Cloud Shell** (recommended) — Create a **Console Connection** to the instance and access it through the **Cloud Shell serial console**.  
+2. **Using a healthy instance** — If another instance exists in the **same subnet**, use it to reach the locked instance.
 
-2️⃣ Using a Healthy Instance in the Same Subnet
+> ✅ **Preferred Method:** Cloud Shell (Console Connection)  
+> This avoids boot volume detach/attach and preserves instance identity.
 
-If Instance 2 (healthy) exists in the same VCN & subnet as Instance 1 (problematic), you can use Instance 2 to reach Instance 1:
+> ✅ After you restore access, you can SSH normally to the instance again.
 
-SSH into the healthy instance using your existing key.
+> 2️⃣ Using a Healthy Instance in the Same Subnet
 
-Use private IP of the problematic instance to access it internally, or mount/edit its boot volume if needed.
+1. If Instance 2 (healthy) exists in the same VCN & subnet as Instance 1 (problematic), you can use Instance 2 to reach Instance 1:
 
-Add your new public key to the authorized_keys file of the problematic instance user.
+2. SSH into the healthy instance using your existing key.
+
+3. Use private IP of the problematic instance to access it internally, or mount/edit its boot volume if needed.
+
+4. Add your new public key to the authorized_keys file of the problematic instance user.
 
 This method requires both instances to be reachable over the same subnet and proper NSG/SecList rules.
 
