@@ -115,7 +115,6 @@ sudo passwd opc
 
 This method requires both instances to be reachable over the same subnet and proper NSG/SecList rules.
 
-
 ## 📝 Key Notes
 
 * Cloud Shell Console Connection is safest and doesn't require stopping or detaching volumes.
