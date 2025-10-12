@@ -72,7 +72,7 @@ SSH to your **App VM** in the **App Subnet** and install:
 sudo yum install -y python3-pip
 pip3 install --upgrade pip
 pip3 install oracledb flask
-
+```
 
 Ensure wallet files (tnsnames.ora, sqlnet.ora, etc.) are in /var/www/html/Wallet_testdb.
 
@@ -80,6 +80,7 @@ Ensure wallet files (tnsnames.ora, sqlnet.ora, etc.) are in /var/www/html/Wallet
 
 On the App VM, create db_connection.py:
 
+```
 import oracledb
 
 wallet_location = "/var/www/html/Wallet_testdb"
@@ -106,12 +107,12 @@ CREATE TABLE my_table (
 print("Table created successfully.")
 cursor.close()
 connection.close()
-
+```
 
 Run it:
-
+```
 python3 /var/www/html/db_connection.py
-
+```
 
 Expected:
 ✅ “Table created successfully.”
@@ -127,9 +128,9 @@ Implements / route for insert form
 Connects to ADB using wallet
 
 Run:
-
+```
 python3 /var/www/html/app.py
-
+```
 
 App listens on port 5000.
 
@@ -160,6 +161,15 @@ Create Listener → HTTP : 80 → Forward to backend set
 
 
 **All 3 Subnets have dedicated Security List rules**
+## 6️⃣ Security Lists & NSGs
+
+| From → To            | Protocol | Port | Description                       |
+|-----------------------|----------|------|------------------------------------|
+| LB → App VM          | TCP      | 5000 | Allow backend traffic             |
+| App VM → ADB         | TCP      | 1522 | Allow SQL\*Net traffic            |
+| User → LB (Web Tier) | TCP      | 80   | Access from browser (restricted)  |
+
+> ✅ Ensure ingress/egress rules are set on the **Web**, **App**, and **DB** Security Lists.
 
 <img width="698" height="347" alt="3_Tier_Web_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/d7d45993-6be1-4210-979a-ed3438239cd3" /><BR>
 <img width="755" height="338" alt="3_Tier_DB_Subnet_Security_List_34" src="https://github.com/user-attachments/assets/78158f69-2be3-4722-9f68-ef28fe67bc11" /><BR>
@@ -167,6 +177,19 @@ Create Listener → HTTP : 80 → Forward to backend set
 <img width="686" height="233" alt="3_Tier_IGW Rule Web Subnet_6" src="https://github.com/user-attachments/assets/d9dc4c82-b92f-424d-9889-1949fa44daf4" /><BR>
 
 **Login to Bastion server and then SSH to the Application Server. Run the App.py script in /var/www/html**
+
+---
+
+## 7️⃣ Validation
+
+1. Open a browser and navigate to:  
+
+http://<LB_PUBLIC_IP>
+
+
+2. Insert a few rows in the form.
+
+3. Click **View Data** → Data should be fetched from **ADB**.
 
 <BR><img width="752" height="253" alt="3_Tier_app script run in app server" src="https://github.com/user-attachments/assets/e9b5d9ef-77f6-4504-b92d-694700939447" /><BR>
 <img width="262" height="190" alt="3_Tier_data insert1" src="https://github.com/user-attachments/assets/4d847cbd-7e97-47b8-a374-dac4fe9f5729" /><BR>
