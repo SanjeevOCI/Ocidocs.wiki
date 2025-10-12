@@ -2,13 +2,6 @@
 
 ---
 
-## 🧭 Architecture Overview
-
-![Architecture Diagram](https://github.com/user-attachments/assets/d42f7497-b18a-4480-92ed-4eb1bb8c182f)  
-*Figure 1. High-level architecture: Object Storage ↔ Instance API connectivity*
-
----
-
 ## ✅ Prerequisites
 
    - A **Bastion (public)** VM for access
