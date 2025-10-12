@@ -76,7 +76,9 @@ pip3 install oracledb flask
 
 Ensure wallet files (tnsnames.ora, sqlnet.ora, etc.) are in /var/www/html/Wallet_testdb.
 
-3️⃣ Create Table in ADB
+---
+
+## 3️⃣ Create Table in ADB
 
 On the App VM, create db_connection.py:
 
@@ -117,7 +119,9 @@ python3 /var/www/html/db_connection.py
 Expected:
 ✅ “Table created successfully.”
 
-4️⃣ Deploy Flask App (Application Tier)
+---
+
+## 4️⃣ Deploy Flask App (Application Tier)
 
 Create app.py in /var/www/html (same as 2-Tier lab):
 
@@ -134,7 +138,9 @@ python3 /var/www/html/app.py
 
 App listens on port 5000.
 
-5️⃣ Create Load Balancer (Web Tier)
+---
+
+## 5️⃣ Create Load Balancer (Web Tier)
 
 ☰ → Networking → Load Balancers → Create Load Balancer
 
@@ -161,6 +167,9 @@ Create Listener → HTTP : 80 → Forward to backend set
 
 
 **All 3 Subnets have dedicated Security List rules**
+
+---
+
 ## 6️⃣ Security Lists & NSGs
 
 | From → To            | Protocol | Port | Description                       |
