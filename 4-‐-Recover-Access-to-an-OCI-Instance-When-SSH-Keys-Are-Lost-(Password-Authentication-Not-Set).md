@@ -96,13 +96,14 @@ sudo su - opc
 mkdir -p ~/.ssh && chmod 700 ~/.ssh
 echo "<your-new-public-key>" >> ~/.ssh/authorized_keys
 chmod 600 ~/.ssh/authorized_keys
-
+```
 
 ### Option B — Temporarily enable password auth
 
-sudo sed -i 's/^#\?PasswordAuthentication .*/PasswordAuthentication yes/' /etc/ssh/sshd_config
+```sudo sed -i 's/^#\?PasswordAuthentication .*/PasswordAuthentication yes/' /etc/ssh/sshd_config
 sudo systemctl reload sshd
 sudo passwd opc
+```
 
 ✅ After you restore access, you can SSH normally to the instance again.
 
