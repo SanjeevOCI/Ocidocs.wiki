@@ -1,5 +1,3 @@
-# 16 – Object Storage to Instance Connectivity using OCI API & CLI
-
 **Objective:** Establish API-based connectivity between **OCI Object Storage** and a **Compute instance**, configure OCI CLI, and perform file transfers securely.  
 
 ---
