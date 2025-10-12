@@ -105,30 +105,24 @@ sudo systemctl reload sshd
 sudo passwd opc
 ```
 
-1. **Using Cloud Shell** (recommended) — Create a **Console Connection** to the instance and access it through the **Cloud Shell serial console**.  
-2. **Using a healthy instance** — If another instance exists in the **same subnet**, use it to reach the locked instance.
-
-> ✅ **Preferred Method:** Cloud Shell (Console Connection)  
-> This avoids boot volume detach/attach and preserves instance identity.
-
 > ✅ After you restore access, you can SSH normally to the instance again.
 
 > 2️⃣ Using a Healthy Instance in the Same Subnet
-
 1. If Instance 2 (healthy) exists in the same VCN & subnet as Instance 1 (problematic), you can use Instance 2 to reach Instance 1:
-
 2. SSH into the healthy instance using your existing key.
-
 3. Use private IP of the problematic instance to access it internally, or mount/edit its boot volume if needed.
-
 4. Add your new public key to the authorized_keys file of the problematic instance user.
 
 This method requires both instances to be reachable over the same subnet and proper NSG/SecList rules.
 
-📝 Key Notes
 
-Cloud Shell Console Connection is safest and doesn't require stopping or detaching volumes.
+## 📝 Key Notes
 
-If using the helper instance method, remember to unmount and detach the volume properly before reattaching.
+* Cloud Shell Console Connection is safest and doesn't require stopping or detaching volumes.
+* If using the helper instance method, remember to unmount and detach the volume properly before reattaching.
+* Always test SSH with the new key after modification.
+---
 
-Always test SSH with the new key after modification.
+## ✅ Summary
+
+We have regained access to a locked OCI instance after both the **SSH key pair** is lost and **password authentication** was never enabled.
