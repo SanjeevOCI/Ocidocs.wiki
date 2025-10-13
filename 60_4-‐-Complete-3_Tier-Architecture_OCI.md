@@ -343,7 +343,7 @@ If your form loads with `127.0.0.1`, change it to your **VM public IP**.
 
 ---
 
-## 2) Provision Autonomous Database (ADB)
+## 2) Provision Load Balancer
 
 <img width="515" height="338" alt="3_Tier_Load_Balancer1_9" src="https://github.com/user-attachments/assets/7b25bd64-cc7c-4acf-a136-95e50e6ddc61" /><BR>
 <img width="668" height="323" alt="3_Tier_Load_Balancer2_3" src="https://github.com/user-attachments/assets/a033497f-06e0-412d-b94d-4c65bd0d7106" /><BR>
