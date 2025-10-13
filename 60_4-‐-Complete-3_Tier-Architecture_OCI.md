@@ -29,9 +29,14 @@ Each subnet will have its own **custom Security List** and **Route Table**.
 
 ---
 
-## 1) Provision Autonomous Database (ADB)
+## 1) Provision Autonomous Database (DB Tier)
 
-Follow the standard ADB provisioning wizard. Suggested: **Always Free**/Dev‑friendly size, workload **ATP/ADW** per your need.
+Follow the ADB creation wizard:
+
+1. ☰ → Oracle Database → Autonomous Database → **Create Autonomous Database**
+2. Choose **ATP/ADW**, workload size (Always Free / Dev)
+3. Configure network (Private endpoint recommended for production)
+4. Set admin password and create DB
 
 **Provisioning flow (illustrated):**
 
