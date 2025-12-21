@@ -94,6 +94,7 @@ From your **private subnet instance**, test connectivity and access to your Obje
 **Example (Linux compute using OCI CLI or curl):**
 ```bash
 oci os bucket list --compartment-id $COMPARTMENT_OCID
+```
 
 
 
