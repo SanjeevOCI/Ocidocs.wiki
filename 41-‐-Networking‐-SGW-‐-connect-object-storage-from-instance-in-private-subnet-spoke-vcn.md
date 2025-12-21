@@ -4,12 +4,6 @@ This guide walks you through granting an instance in a **private subnet** secure
 
 ---
 
-## What Is a Service Gateway?
-
-A **Service Gateway** enables traffic from resources without public IP addresses in your VCN to access supported Oracle services (such as Object Storage) **privately** without traversing the public internet. The traffic stays within the Oracle Services Network (OSN). 
-
----
-
 ## Prerequisites
 
 Before starting this guide, ensure you have:
