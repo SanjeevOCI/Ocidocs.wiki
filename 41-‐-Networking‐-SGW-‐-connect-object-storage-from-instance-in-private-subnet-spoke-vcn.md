@@ -1,12 +1,12 @@
 # Connect Object Storage from Instance in Private Subnet (Spoke VCN) Using Service Gateway
 
-This guide walks you through granting an instance in a **private subnet** secure access to **OCI Object Storage** using a **Service Gateway** within a VCN. With this setup, your workload can access Object Storage without requiring public IPs or Internet access, keeping traffic private within OCI’s network. :contentReference[oaicite:0]{index=0}
+This guide walks you through granting an instance in a **private subnet** secure access to **OCI Object Storage** using a **Service Gateway** within a VCN. With this setup, your workload can access Object Storage without requiring public IPs or Internet access, keeping traffic private within OCI’s network.
 
 ---
 
 ## What Is a Service Gateway?
 
-A **Service Gateway** enables traffic from resources without public IP addresses in your VCN to access supported Oracle services (such as Object Storage) **privately** without traversing the public internet. The traffic stays within the Oracle Services Network (OSN). :contentReference[oaicite:1]{index=1}
+A **Service Gateway** enables traffic from resources without public IP addresses in your VCN to access supported Oracle services (such as Object Storage) **privately** without traversing the public internet. The traffic stays within the Oracle Services Network (OSN). 
 
 ---
 
