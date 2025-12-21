@@ -1,4 +1,100 @@
-### Steps to connect object storage from instance in private subnet spoke vcn
+# Connect Object Storage from Instance in Private Subnet (Spoke VCN) Using Service Gateway
+
+This guide walks you through granting an instance in a **private subnet** secure access to **OCI Object Storage** using a **Service Gateway** within a VCN. With this setup, your workload can access Object Storage without requiring public IPs or Internet access, keeping traffic private within OCI’s network. :contentReference[oaicite:0]{index=0}
+
+---
+
+## What Is a Service Gateway?
+
+A **Service Gateway** enables traffic from resources without public IP addresses in your VCN to access supported Oracle services (such as Object Storage) **privately** without traversing the public internet. The traffic stays within the Oracle Services Network (OSN). :contentReference[oaicite:1]{index=1}
+
+---
+
+## Prerequisites
+
+Before starting this guide, ensure you have:
+
+- A **VCN with at least one private subnet**
+- A **Compute Instance** deployed in the private subnet
+- An **Object Storage bucket** created in the same region
+- Appropriate **IAM policies** allowing your instance to access Object Storage
+
+---
+
+## Steps
+
+### 1. Create or Validate the VCN and Subnets
+
+Make sure your VCN has:
+
+- A **private subnet** where your instance runs
+- Optionally, a **public subnet** if you need public resources
+
+**Screenshot — VCN and Subnets**  
+![VCN and Subnets Overview](VCN_Subnets_Overview)  
+*View of VCN with private and public subnet definitions.*
+
+---
+
+### 2. Create the Service Gateway
+
+1. In the OCI Console, open the **Navigation Menu** and go to **Networking → Virtual Cloud Networks**.  
+2. Select your **VCN**.  
+3. Under the **Resources** section, choose **Service Gateways**.  
+4. Click **Create Service Gateway**.  
+5. Provide a **Name** and optionally a **Description**.  
+6. Under **Services**, select either:
+   - **OCI Object Storage** (for only Object Storage access), or
+   - **All Services in Oracle Services Network** (for broader access).  
+7. Click **Create Service Gateway**. :contentReference[oaicite:2]{index=2}
+
+**Screenshot — Create Service Gateway**  
+![Create Service Gateway](Create_Service_Gateway)  
+*Configuring the Service Gateway and selecting supported services.*
+
+---
+
+### 3. Update Route Table for Private Subnet
+
+1. Go to **Networking → Route Tables**.  
+2. Locate the route table associated with your **private subnet**.  
+3. Click **Edit Route Rules**.  
+4. Add a new rule with:
+   - **Destination Type:** Service CIDR Label
+   - **Destination:** Object Storage (or OSN service CIDR label)
+   - **Target Type:** Service Gateway
+   - **Target:** The Service Gateway created in Step 2  
+5. Save the route rules.
+
+This ensures traffic from the private subnet destined for Object Storage uses the Service Gateway. :contentReference[oaicite:3]{index=3}
+
+**Screenshot — Route Rule Update**  
+![Route Rule Update](Route_Rule_Service_Gateway)  
+*Configuring the private subnet route table to direct OS traffic to the Service Gateway.*
+
+---
+
+### 4. Configure Security Lists (If Needed)
+
+Ensure the **security list / NSG** for the private subnet allows outbound traffic to Object Storage endpoints:
+
+- **TCP** for required application ports (e.g., HTTPS 443)  
+- Allow egress to 0.0.0.0/0 (or restricted CIDR blocks based on policy)
+
+**Screenshot — Security List Rules**  
+![Security List for Private Subnet](Security_List_Private)  
+*Security list showing outbound rules for private subnet.*
+
+---
+
+### 5. Test Object Storage Access from the Private Instance
+
+From your **private subnet instance**, test connectivity and access to your Object Storage bucket.
+
+**Example (Linux compute using OCI CLI or curl):**
+```bash
+oci os bucket list --compartment-id $COMPARTMENT_OCID
+
 
 
 ![New_Server_1](https://github.com/user-attachments/assets/6a514453-eec3-4941-ab2e-6b78a86cc600)
