@@ -63,7 +63,7 @@ Before starting this guide, ensure you have:
 
 ![Sample file uploaded to bucket](https://github.com/user-attachments/assets/219a9ffc-a130-4949-8c24-9ad9f8255f10)
 
-# Conclusion:
+## Conclusion:
 This lab demonstrated how Service Gateway provides a secure, scalable, and cost-effective method for private communication between resources in a Spoke VCN and OCI Object Storage, making it a key component of enterprise OCI networking architectures.
 
 
