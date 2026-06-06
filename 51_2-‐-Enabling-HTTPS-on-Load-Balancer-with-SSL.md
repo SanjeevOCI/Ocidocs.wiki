@@ -4,6 +4,13 @@ This guide walks through creating an SSL certificate in OCI and attaching it to 
 
 ---
 
+## Generate SSL Certificate using Java Keytool
+
+### Install Java
+
+```bash
+yum install java
+
 ## 1. Navigate to the Load Balancer
 1. Open the OCI Console.
 2. Go to **Networking → Load Balancers**.
