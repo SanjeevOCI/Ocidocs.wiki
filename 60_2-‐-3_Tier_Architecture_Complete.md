@@ -254,11 +254,13 @@ Use OCI Bastion session to reach App VM.
 
 ```bash
 ssh -i ~/.ssh/id_rsa opc@<app-private-ip>
+```
 
 
 Step 2: Install Web Server / App
 Example: simple Python Flask app
 
+```bash
 sudo yum install -y python3
 cat <<EOF > app.py
 from flask import Flask
@@ -270,7 +272,7 @@ app.run(host='0.0.0.0', port=8080)
 EOF
 
 python3 app.py &
-
+```
 
 Step 3: Configure DB (Optional)
 
@@ -289,13 +291,15 @@ From Web VM:
 
 From Web VM:
 
+```bash
 curl http://10.0.2.10:8080
-
+```
 
 From App VM:
 
+```bash
 mysql -h 10.0.3.10 -u root -p
-
+```
 
 ✅ Expected Results:
 
