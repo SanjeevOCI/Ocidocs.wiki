@@ -280,7 +280,7 @@ SSH into vm-db, install MySQL / Postgres and create a small table. Update app.py
 
 Expected Result: App tier serves content and can connect to DB tier privately.
 
-10. Validate the Architecture
+## 10. Validate the Architecture
 Web Access
 
 Access Web VM Public IP via browser → should load NGINX/Apache or app
@@ -311,7 +311,8 @@ App → DB works privately
 
 DB is isolated (no Internet access)
 
-11. Cleanup
+
+## 11. Cleanup
 
 Delete Compute Instances (Web, App, DB)
 
@@ -327,7 +328,8 @@ Delete Compartment
 
 Expected Result: All resources cleaned up.
 
-12. Troubleshooting
+
+## 12. Troubleshooting
 
 Cannot SSH to App/DB: Check Bastion target subnet and NSG ingress from Bastion
 
