@@ -49,7 +49,7 @@ Rotate keys every quarter or every 6 months. This allows the New data to get enc
 
 
 
-## 4. Encrypt Boot volume with Custom managed keys
+## 4. Encrypt Boot volume with Customer-Managed Keys (CMKs)
 
 1. Navigate to Burger Menu --> Storage --> Boot Volumes --> Select the Boot Volume --> Click on Encryption Key --> Assign
 
@@ -81,7 +81,7 @@ Rotate keys every quarter or every 6 months. This allows the New data to get enc
 
 
 
-## 5. Encrypt Block volume with Custom managed keys
+## 5. Encrypt Block volume with Customer-Managed Keys (CMKs)
 
 1. Navigate to Burger Menu --> Storage --> Block Volumes --> Select the Block Volume --> Click on Encryption Key --> Assign
 
