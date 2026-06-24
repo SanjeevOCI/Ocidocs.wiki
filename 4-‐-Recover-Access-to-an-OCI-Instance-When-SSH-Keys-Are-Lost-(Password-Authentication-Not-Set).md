@@ -33,7 +33,9 @@ There are **two ways** to regain access:
 
 ### Step 2: Open Cloud Shell Session
 
-Click the **Cloud Shell** icon at the bottom of the OCI Console. This will open an interactive shell session in your browser, authenticated with your OCI identity.
+1. Click the **Cloud Shell** icon at the bottom of the OCI Console. This will open an interactive shell session in your browser, authenticated with your OCI identity. Cd to .ssh directory.
+
+2. Use the command "ssh-keygen" to create Public Key(id_rsa.pub) & Private Key(id_rsa)
 
 ![CloudShell access step 1](https://github.com/user-attachments/assets/09423aa4-9040-453c-9520-7ac5d98459f7)
 ![CloudShell access step 2](https://github.com/user-attachments/assets/73de2566-db9e-4254-a50f-4e933b318582)
